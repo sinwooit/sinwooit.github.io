@@ -3,45 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>신우아이티 | 고치는 닥터김 & 정리하는 김선장 - 인천·경기 네트워크 랜공사·선정리</title>
-  <meta name="description" content="네트워크주치의 닥터김, 선정리장인 김선장 신우아이티입니다. 인천·부천·경기 사무실·공장 랜공사, 통신 단자함·서버랙 선정리, 네트워크 장애 점검 전문." />
+  <title>신우아이티 | 고치는 닥터김 · 정리하는 김선장 - 인천·부천·수도권 랜공사·선정리</title>
+  <meta name="description" content="인천·부천·수도권 사무실·공장·병원 랜공사, 통신랙·책상 하부 선정리, 네트워크 장애 정밀 진단 및 정기 유지보수 전문 신우아이티(SinwooiT)입니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --primary: #0f4c81;
-      --primary-dark: #093256;
-      --primary-light: #e8f1f8;
-      --accent: #0077cc;
-      --text-main: #1e293b;
-      --text-sub: #475569;
-      --bg-light: #f8fafc;
+      --navy: #0f2544;
+      --navy-dark: #09172c;
+      --blue: #1e4b8f;
+      --orange: #f37021;
+      --orange-hover: #d95d12;
+      --bg-light: #f6f8fb;
+      --card-bg: #ffffff;
+      --text-main: #1a2433;
+      --text-sub: #526075;
       --border: #e2e8f0;
-      --white: #ffffff;
+      --naver: #03c75a;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
       color: var(--text-main);
+      background: #ffffff;
       line-height: 1.65;
-      background-color: var(--white);
       word-break: keep-all;
     }
-
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    .container {
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
+    a { text-decoration: none; color: inherit; }
 
     /* Header */
     header {
@@ -49,571 +40,318 @@
       top: 0;
       z-index: 100;
       background: rgba(255, 255, 255, 0.96);
-      border-bottom: 1px solid var(--border);
       backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
     }
-
     .header-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 14px 20px;
       display: flex;
+      align-items: center;
       justify-content: space-between;
+      gap: 16px;
+    }
+    .brand-area {
+      display: flex;
       align-items: center;
-      height: 68px;
+      gap: 16px;
     }
-
-    .brand {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .brand-title {
-      font-size: 1.2rem;
-      font-weight: 800;
-      color: var(--primary);
-      letter-spacing: -0.02em;
-    }
-
-    .brand-sub {
-      font-size: 0.78rem;
-      color: var(--text-sub);
-      font-weight: 600;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 20px;
-      align-items: center;
-      font-size: 0.95rem;
-      font-weight: 600;
-    }
-
-    .nav-links a:hover {
-      color: var(--accent);
-    }
-
-    .header-cta {
-      background: var(--primary);
-      color: var(--white) !important;
-      padding: 8px 16px;
-      border-radius: 6px;
-      font-size: 0.9rem;
-      transition: background 0.2s;
-    }
-
-    .header-cta:hover {
-      background: var(--primary-dark);
-    }
-
-    /* Hero */
-    .hero {
-      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 60%, #1665a8 100%);
-      color: var(--white);
-      padding: 84px 0 76px;
-      text-align: center;
-    }
-
-    .hero-badge {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.16);
-      border: 1px solid rgba(255, 255, 255, 0.3);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 18px;
-    }
-
-    .hero h1 {
-      font-size: 2.35rem;
-      font-weight: 800;
-      line-height: 1.3;
-      margin-bottom: 16px;
-      letter-spacing: -0.03em;
-    }
-
-    .hero p {
-      font-size: 1.08rem;
-      color: #dbeafe;
-      max-width: 680px;
-      margin: 0 auto 32px;
-    }
-
-    .hero-buttons {
-      display: flex;
-      justify-content: center;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .btn-primary {
-      background: var(--white);
-      color: var(--primary);
-      font-weight: 700;
-      padding: 14px 26px;
-      border-radius: 8px;
-      font-size: 1rem;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-      transition: transform 0.15s;
-    }
-
-    .btn-primary:hover {
-      transform: translateY(-2px);
-    }
-
-    .btn-outline {
-      background: transparent;
-      color: var(--white);
-      border: 1.5px solid rgba(255, 255, 255, 0.75);
-      font-weight: 600;
-      padding: 14px 24px;
-      border-radius: 8px;
-      font-size: 1rem;
-      transition: background 0.2s;
-    }
-
-    .btn-outline:hover {
-      background: rgba(255, 255, 255, 0.12);
-    }
-
-    /* Section Common */
-    section {
-      padding: 72px 0;
-    }
-
-    .section-alt {
-      background-color: var(--bg-light);
-    }
-
-    .section-header {
-      text-align: center;
-      margin-bottom: 44px;
-    }
-
-    .section-tag {
-      color: var(--accent);
-      font-weight: 700;
-      font-size: 0.88rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+    .brand-logo {
+      height: 44px;
+      width: auto;
       display: block;
-      margin-bottom: 6px;
     }
-
-    .section-title {
-      font-size: 1.85rem;
+    .brand-divider {
+      width: 1px;
+      height: 28px;
+      background: #cbd5e1;
+    }
+    .brand-tagline strong {
+      display: block;
+      font-size: 15px;
       font-weight: 800;
-      color: var(--text-main);
-      margin-bottom: 10px;
-      letter-spacing: -0.02em;
+      color: var(--navy);
+      line-height: 1.25;
     }
-
-    .section-desc {
+    .brand-tagline span {
+      display: block;
+      font-size: 12px;
       color: var(--text-sub);
-      font-size: 1rem;
     }
-
-    /* Grid Cards */
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
     }
-
-    .card {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 28px;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    .header-nav a.nav-link {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-main);
+      transition: color 0.2s;
     }
-
-    .card-icon {
+    .header-nav a.nav-link:hover { color: var(--orange); }
+    .btn-naver-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--navy);
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      transition: background 0.2s;
+    }
+    .btn-naver-top:hover { background: var(--blue); }
+    .naver-badge {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 44px;
-      height: 44px;
-      background: var(--primary-light);
-      color: var(--primary);
-      font-weight: 800;
-      font-size: 1.1rem;
-      border-radius: 10px;
-      margin-bottom: 16px;
+      width: 18px;
+      height: 18px;
+      background: var(--naver);
+      color: #fff;
+      font-weight: 900;
+      font-size: 11px;
+      border-radius: 4px;
     }
 
-    .card h3 {
-      font-size: 1.2rem;
-      font-weight: 700;
-      margin-bottom: 10px;
-      color: var(--text-main);
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #0b1d38 0%, #153766 55%, #1d4b8c 100%);
+      color: #fff;
+      padding: 68px 20px 76px;
     }
-
-    .card p {
-      color: var(--text-sub);
-      font-size: 0.95rem;
+    .hero-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
     }
-
-    .card ul {
-      margin-top: 12px;
-      padding-left: 18px;
-      color: var(--text-sub);
-      font-size: 0.92rem;
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #e2e8f0;
+      margin-bottom: 20px;
     }
-
-    .card ul li {
-      margin-bottom: 4px;
+    .hero-pill::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--orange);
     }
-
-    /* Philosophy Banner */
-    .motto-box {
-      background: var(--primary-light);
-      border-left: 5px solid var(--primary);
-      padding: 24px 28px;
-      border-radius: 8px;
-      margin-bottom: 36px;
+    .hero h1 {
+      font-size: clamp(32px, 4.2vw, 48px);
+      font-weight: 900;
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
     }
-
-    .motto-box strong {
-      display: block;
-      font-size: 1.15rem;
-      color: var(--primary-dark);
-      margin-bottom: 6px;
+    .hero-desc {
+      font-size: 16px;
+      color: #dbeafe;
+      margin-bottom: 24px;
+      max-width: 560px;
     }
-
-    .motto-box p {
-      color: var(--text-sub);
-      font-size: 0.96rem;
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 32px;
     }
-
-    /* Portfolio */
-    .case-tag {
-      display: inline-block;
-      background: #e0f2fe;
-      color: #0369a1;
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 4px 10px;
+    .hero-tags span {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 5px 12px;
       border-radius: 6px;
-      margin-bottom: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #f1f5f9;
     }
-
-    .case-link {
-      display: inline-block;
-      margin-top: 14px;
-      color: var(--accent);
-      font-weight: 700;
-      font-size: 0.92rem;
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
     }
-
-    .case-link:hover {
-      text-decoration: underline;
-    }
-
-    /* FAQ */
-    .faq-item {
-      background: var(--white);
-      border: 1px solid var(--border);
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--orange);
+      color: #fff;
+      padding: 15px 24px;
       border-radius: 10px;
-      padding: 22px 24px;
+      font-size: 15px;
+      font-weight: 800;
+      box-shadow: 0 8px 20px rgba(243, 112, 33, 0.35);
+      transition: transform 0.15s, background 0.2s;
+    }
+    .btn-primary:hover {
+      background: var(--orange-hover);
+      transform: translateY(-2px);
+    }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      color: var(--navy);
+      padding: 15px 22px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 800;
+      transition: transform 0.15s, background 0.2s;
+    }
+    .btn-secondary:hover {
+      background: #f1f5f9;
+      transform: translateY(-2px);
+    }
+
+    /* KIM-SUNJANG STANDARD Card */
+    .standard-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 16px;
+      padding: 24px;
+      backdrop-filter: blur(10px);
+    }
+    .standard-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .standard-label {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #93c5fd;
+    }
+    .standard-badge {
+      background: var(--orange);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .standard-card h3 {
+      font-size: 19px;
+      font-weight: 800;
       margin-bottom: 16px;
     }
-
-    .faq-q {
-      font-weight: 700;
-      font-size: 1.05rem;
-      color: var(--primary-dark);
-      margin-bottom: 8px;
+    .rack-box {
+      background: #09172c;
+      border: 1px solid rgba(147, 197, 253, 0.25);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 16px;
     }
-
-    .faq-a {
-      color: var(--text-sub);
-      font-size: 0.95rem;
+    .rack-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #93c5fd;
+      margin-bottom: 12px;
+      font-weight: 600;
     }
-
-    /* Contact CTA */
-    .contact-box {
-      background: var(--primary-dark);
-      color: var(--white);
-      border-radius: 16px;
-      padding: 48px 32px;
+    .port-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    .port-tag {
+      background: rgba(255, 255, 255, 0.07);
+      border-left: 3px solid var(--orange);
+      padding: 7px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .port-tag strong { color: #fde68a; font-family: monospace; font-size: 12px; }
+    .port-tag span { color: #e2e8f0; }
+    .standard-checks {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      font-size: 13px;
+      color: #e2e8f0;
+      margin-bottom: 14px;
+    }
+    .standard-checks div::before {
+      content: "✔ ";
+      color: #4ade80;
+      font-weight: 800;
+    }
+    .standard-quote {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      color: #fde68a;
+      font-weight: 600;
       text-align: center;
     }
 
-    .contact-box h2 {
-      font-size: 1.75rem;
+    /* Section Common */
+    section { padding: 76px 20px; }
+    .section-inner { max-width: 1180px; margin: 0 auto; }
+    .section-eyebrow {
+      display: block;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      color: var(--orange);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+    .section-title {
+      font-size: clamp(26px, 3vw, 34px);
+      font-weight: 900;
+      color: var(--navy);
       margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+    .section-desc {
+      font-size: 16px;
+      color: var(--text-sub);
+      margin-bottom: 40px;
+      max-width: 720px;
     }
 
-    .contact-box p {
-      color: #cbd5e1;
-      margin-bottom: 28px;
+    /* Principles Grid */
+    .bg-light { background: var(--bg-light); }
+    .principles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
     }
-
-    .contact-methods {
-      display: flex;
-      justify-content: center;
-      gap: 16px;
-      flex-wrap: wrap;
-      margin-bottom: 20px;
+    .principle-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: 0 4px 14px rgba(15, 37, 68, 0.04);
     }
-
-    .contact-pill {
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      padding: 12px 22px;
-      border-radius: 8px;
-      font-weight: 700;
-      font-size: 1.05rem;
+    .principle-card.wide {
+      grid-column: 1 / -1;
+      background: linear-gradient(135deg, #0f2544 0%, #1a3d70 100%);
+      color: #fff;
+      border: none;
     }
-
-    /* Footer */
-    footer {
-      background: #0f172a;
-      color: #94a3b8;
-      padding: 44px 0;
-      font-size: 0.88rem;
-    }
-
-    .footer-title {
-      color: var(--white);
-      font-weight: 700;
-      font-size: 1rem;
-      margin-bottom: 10px;
-    }
-
-    .footer-info p {
-      margin-bottom: 4px;
-    }
-
-    @media (max-width: 768px) {
-      .nav-links a:not(.header-cta) {
-        display: none;
-      }
-      .hero h1 {
-        font-size: 1.8rem;
-      }
-      .grid-2 {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
-</head>
-<body>
-
-  <!-- 상단 헤더 -->
-  <header>
-    <div class="container header-inner">
-      <a href="#" class="brand">
-        <span class="brand-title">신우아이티</span>
-        <span class="brand-sub">고치는 닥터김 · 정리하는 김선장</span>
-      </a>
-      <nav class="nav-links">
-        <a href="#services">전문분야</a>
-        <a href="#standards">시공원칙</a>
-        <a href="#cases">시공사례</a>
-        <a href="#faq">자주묻는질문</a>
-        <a href="tel:032-553-2364" class="header-cta">전화상담 032-553-2364</a>
-      </nav>
-    </div>
-  </header>
-
-  <!-- 메인 히어로 영역 -->
-  <section class="hero">
-    <div class="container">
-      <span class="hero-badge">인천 · 부천 · 서울 · 경기 기업 네트워크 & 선정리 전문</span>
-      <h1>고치는 닥터김, 정리하는 김선장<br />신우아이티가 현장의 기준을 바꿉니다</h1>
-      <p>
-        얽히고설킨 사무실 랜선과 어수선한 통신 단자함, 원인 모를 인터넷 속도 저하까지.<br />
-        보이지 않는 천장 텍스 배선부터 책상 하부 어댑터 수납까지 추후 유지보수를 생각하며 시공합니다.
-      </p>
-      <div class="hero-buttons">
-        <a href="tel:032-553-2364" class="btn-primary">전화 문의하기 (032-553-2364)</a>
-        <a href="https://blog.naver.com/comajac" target="_blank" rel="noopener" class="btn-outline">네이버 블로그 시공사례 보기 ↗</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 핵심 서비스 -->
-  <section id="services">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">SERVICES</span>
-        <h2 class="section-title">신우아이티 핵심 전문 분야</h2>
-        <p class="section-desc">소규모 사무실부터 대규모 공단·지식산업센터까지 현장 맞춤형으로 구축합니다.</p>
-      </div>
-
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-icon">01</div>
-          <h3>사무실·공장 네트워크 랜공사</h3>
-          <p>신규 입주 및 자리 재배치에 따른 UTP(Cat.5e / Cat.6) 포설, 천장 텍스 배선, 벽면 랜단자(키스톤 잭) 교체 및 바닥 몰딩 마감까지 깔끔하게 시공합니다.</p>
-          <ul>
-            <li>책상 클러스터별 직통 회선 포설 및 RJ45 정밀 결선</li>
-            <li>공장·창고 고소작업대 활용 무선 AP(와이파이) 음영지역 해소</li>
-          </ul>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">02</div>
-          <h3>통신 단자함·서버랙·책상 선정리</h3>
-          <p>장비가 매달려 문이 닫히지 않는 단자함과 발에 걸리는 책상 밑 멀티탭·어댑터를 PVC 배선 덕트 트레이로 안전하고 규격화되게 수납합니다.</p>
-          <ul>
-            <li>케이블 타이 과다 사용 배제 (피복 손상 및 유지보수 불편 방지)</li>
-            <li>재사용 가능한 꽈배기벨크로 및 여유 선(여장) 정리</li>
-          </ul>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">03</div>
-          <h3>네트워크 장애 진단 및 속도 복구</h3>
-          <p>인터넷 끊김, 내부망 충돌, 와이파이 속도 저하 등 원인을 찾기 힘든 고질적인 네트워크 문제를 전문 계측기로 정확히 진단해 해결합니다.</p>
-          <ul>
-            <li>비표준 공인 IP 대역 오설정 교정 및 표준 사설 IP 체계 구축</li>
-            <li>공유기·스위치 허브 루핑 점검 및 2.4GHz/5GHz 채널 최적화</li>
-          </ul>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">04</div>
-          <h3>통신사 영업점·인테리어 B2B 협업 시공</h3>
-          <p>기업 인터넷 개통 영업 파트너사, 사무실 인테리어 업체, 부동산 중개법인과의 B2B 현장 협업을 통해 최상의 마감 퀄리티를 보장합니다.</p>
-          <ul>
-            <li>개통 일정에 맞춘 신속한 현장 답사 및 정확한 물량 산출</li>
-            <li>시공 전·후 4:3 규격 사진 리포트 및 회선 라벨 맵 제공</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 시공원칙 -->
-  <section id="standards" class="section-alt">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">STANDARDS</span>
-        <h2 class="section-title">완벽을 추구하는 김선장의 4대 시공 원칙</h2>
-        <p class="section-desc">"완벽은 없지만 완벽하고자 하는 마음만 있을 뿐입니다."</p>
-      </div>
-
-      <div class="motto-box">
-        <strong>왜 신우아이티의 선정리는 시간이 지나도 유지보수가 쉬울까요?</strong>
-        <p>당장 눈앞의 선만 묶어두는 임시방편이 아니라, 1년 뒤 장비 교체나 인원 증설 시에도 담당자가 한눈에 회선을 파악할 수 있도록 설계하기 때문입니다.</p>
-      </div>
-
-      <div class="grid-2">
-        <div class="card">
-          <h3>1. 12mm 전용 라벨링 & 전 회선 테스터 검증</h3>
-          <p>기존 선을 분리하기 전 양단 라벨링(예: D01-1 / D01-S1)을 먼저 수행하며, 결선 완료 후 모든 포트에 NOYAFA 네트워크 테스터기를 물려 <strong>1000Mbps(기가비트) Full Duplex</strong> 정상 링크를 직접 확인합니다.</p>
-        </div>
-
-        <div class="card">
-          <h3>2. PVC 배선 덕트 활용 어댑터 안전 수납</h3>
-          <p>무거운 전원 어댑터와 소형 허브가 공중에 매달려 단선되거나 열화되는 것을 막기 위해, 단자함과 책상 하부 규격에 맞춘 PVC 배선 덕트를 설치해 깔끔하게 수납합니다.</p>
-        </div>
-
-        <div class="card">
-          <h3>3. 국제 표준 사설 IP(RFC 1918) 설계 원칙</h3>
-          <p>외부 웹사이트 접속 장애나 보안 충돌을 유발하는 비표준 IP 대역 사용을 배제하고, 표준 사설 IP(`192.168.x.x`, `10.x.x.x`)와 체계적인 서브넷으로 안정적인 사내망을 구축합니다.</p>
-        </div>
-
-        <div class="card">
-          <h3>4. 투명한 사후 보증 (자재 1년 · 시공 1개월)</h3>
-          <p>공급해 드린 네트워크 자재(허브·공유기 등)는 <strong>1년 무상 A/S</strong>, 시공 결선 불량에 대해서는 <strong>1개월 무상 A/S</strong>를 제공하여 시공 후에도 안심하고 업무에 집중하실 수 있습니다.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 시공사례 -->
-  <section id="cases">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">PORTFOLIO</span>
-        <h2 class="section-title">현장 시공사례 하이라이트</h2>
-        <p class="section-desc">실제 현장의 시공 과정과 전·후 변화는 네이버 블로그에서 상세히 확인하실 수 있습니다.</p>
-      </div>
-
-      <div class="grid-2">
-        <div class="card">
-          <span class="case-tag">인천 미추홀구 공단 · B2B 협업</span>
-          <h3>기업 사무실 천장 텍스 배선 및 단자함·책상 PVC 덕트 정리</h3>
-          <p>통신사 영업 파트너(알엔컨설팅)와 협업하여 복도 천장 텍스 랜선 포설, 불량 벽면 키스톤 잭 교체(기가비트 복구), 단자함 및 책상 하부 어댑터 PVC 덕트 수납을 완료했습니다.</p>
-          <a href="https://blog.naver.com/comajac/224516128372" target="_blank" rel="noopener" class="case-link">블로그에서 현장 사진 보기 →</a>
-        </div>
-
-        <div class="card">
-          <span class="case-tag">인천 보험대리점 · 140회선 대규모 구축</span>
-          <h3>18개 책상 클러스터 Cat.5e 배선 및 6단 허브랙 구축</h3>
-          <p>다수의 상담 좌석과 복합기·IP 전화기 회선이 밀집된 대형 사무실에 메인 허브랙 구성, 전 좌석 양단 라벨링, 책상 하부 선정리 및 포트 매핑 문서화를 진행했습니다.</p>
-          <a href="https://blog.naver.com/comajac" target="_blank" rel="noopener" class="case-link">블로그 전체 시공사례 보기 →</a>
-        </div>
-
-        <div class="card">
-          <span class="case-tag">남동공단 지식산업센터 · 20인 사무실</span>
-          <h3>신규 입주 사무실 단독 구조화 배선 및 몰딩 마감</h3>
-          <p>사무실 레이아웃에 맞춘 바닥·벽면 몰딩 마감과 스위치 허브 및 공유기 재배치, 업무용 PC·전화기 회선 통합 정리를 1.5일 만에 정밀 시공했습니다.</p>
-          <a href="https://blog.naver.com/comajac" target="_blank" rel="noopener" class="case-link">블로그 전체 시공사례 보기 →</a>
-        </div>
-
-        <div class="card">
-          <span class="case-tag">남동공단 산업현장 · 무선 네트워크</span>
-          <h3>고소작업대 활용 산업용 무선 AP 10대 구축</h3>
-          <p>넓은 생산 현장과 물류 구역의 와이파이 음영지역을 해소하기 위해 고소작업대를 투입하여 천장부 LAN 포설 및 Roaming 지원 무선 AP 10대를 안정적으로 세팅했습니다.</p>
-          <a href="https://blog.naver.com/comajac" target="_blank" rel="noopener" class="case-link">블로그 전체 시공사례 보기 →</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq" class="section-alt">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">FAQ</span>
-        <h2 class="section-title">현장에서 자주 묻는 질문</h2>
-      </div>
-
-      <div class="faq-item">
-        <div class="faq-q">Q1. 벽면 랜단자가 고장 났을 때, 선을 처음부터 새로 다 깔아야 하나요?</div>
-        <div class="faq-a">아닙니다. 기존 매립 케이블 자체에 단선이 없다면, 접촉 불량이 발생한 벽면 아울렛(키스톤 잭)만 정확히 점검해 교체해 주면 정상 복구됩니다. 교체 후 전용 테스터기로 1000Mbps(기가비트) 정상 속도와 신호 상태를 눈으로 직접 확인시켜 드립니다.</div>
-      </div>
-
-      <div class="faq-item">
-        <div class="faq-q">Q2. 단자함이나 책상 밑 어댑터 정리에 왜 PVC 배선 덕트를 사용하나요?</div>
-        <div class="faq-a">케이블 타이로 선을 너무 꽉 조이면 케이블 피복이 눌려 속도 저하가 생기거나 추후 유지보수 시 선을 풀기 어렵습니다. PVC 배선 덕트를 트레이처럼 설치하면 무거운 전원 어댑터와 소형 허브, 여유 배선을 안전하게 수납할 수 있어 단선과 발열을 예방합니다.</div>
-      </div>
-
-      <div class="faq-item">
-        <div class="faq-q">Q3. 출장 가능 지역과 견적 문의는 어떻게 진행되나요?</div>
-        <div class="faq-a">인천(서구, 부평구, 계양구, 미추홀구, 남동공단 등)과 부천을 중심으로 서울·경기 수도권 전역 출장 시공이 가능합니다. 현장 사진이나 회선 수량을 전화 또는 카카오톡으로 보내주시면 빠르고 정직한 견적을 안내해 드립니다.</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 하단 문의 CTA -->
-  <section>
-    <div class="container">
-      <div class="contact-box">
-        <h2>우리 사무실 네트워크, 지금 깔끔하게 점검받아 보세요</h2>
-        <p>현장 상황에 딱 맞는 정직한 견적과 꼼꼼한 시공으로 보답하겠습니다.</p>
-        <div class="contact-methods">
-          <a href="tel:032-553-2364" class="contact-pill">📞 전화 상담: 032-553-2364</a>
-          <div class="contact-pill">💬 카카오톡 ID: kimyujae</div>
-          <a href="https://blog.naver.com/comajac" target="_blank" rel="noopener" class="contact-pill">📝 네이버 블로그 바로가기</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 푸터 -->
-  <footer>
-    <div class="container footer-info">
-      <div class="footer-title">신우아이티 (네트워크주치의 닥터김 · 선정리장인 김선장)</div>
-      <p>대표자: 김유재 | 사업자등록번호: 122-14-44912</p>
-      <p>사업장 소재지: 인천광역시 부평구 청천동 400-9</p>
-      <p>대표전화: 032-553-2364 | 이메일: comajac@naver.com | 카카오톡: kimyujae</p>
-      <p style="margin-top: 14px; color: #64748b;">© 2026 신우아이티 (sinwooit.kr). All rights reserved.</p>
-    </div>
-  </footer>
-
-</body>
-</html>
+    .principle-num {
+      font-size: 12px;
+      font-weight: 800;
