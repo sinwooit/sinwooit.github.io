@@ -55,12 +55,13 @@
     .brand-area {
       display: flex;
       align-items: center;
-      gap: 16px;
+      gap: 14px;
     }
     .brand-logo {
-      height: 44px;
+      height: 42px;
       width: auto;
       display: block;
+      object-fit: contain;
     }
     .brand-divider {
       width: 1px;
@@ -103,7 +104,7 @@
       gap: 7px;
       background: var(--navy);
       color: #fff;
-      padding: 8px 16px;
+      padding: 8px 14px;
       border-radius: 8px;
       font-size: 13px;
       font-weight: 700;
@@ -117,12 +118,6 @@
       font-size: 12.5px;
       font-weight: 800;
       color: var(--navy);
-    }
-    .header-phones a {
-      display: inline-flex;
-      align-items: center;
-      gap: 3px;
-      transition: color 0.2s;
     }
     .header-phones a:hover {
       color: var(--orange);
@@ -180,9 +175,9 @@
       background: var(--orange);
     }
     .hero h1 {
-      font-size: clamp(32px, 4.2vw, 48px);
+      font-size: clamp(30px, 4vw, 46px);
       font-weight: 900;
-      line-height: 1.24;
+      line-height: 1.25;
       letter-spacing: -0.02em;
       margin-bottom: 18px;
     }
@@ -367,4 +362,464 @@
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 20px;
     }
-    .principle
+    .principle-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px 24px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .principle-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(15, 37, 68, 0.08);
+    }
+    .principle-num {
+      display: inline-block;
+      background: rgba(243, 112, 33, 0.12);
+      color: var(--orange);
+      font-size: 12px;
+      font-weight: 900;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 14px;
+    }
+    .principle-card h3 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+    .principle-card p {
+      font-size: 14.5px;
+      color: var(--text-sub);
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+    .service-card {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 30px 26px;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .service-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--blue);
+      background: #eff6ff;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+    .service-card h3 {
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+    .service-card p {
+      font-size: 15px;
+      color: var(--text-sub);
+      margin-bottom: 18px;
+    }
+    .service-list {
+      list-style: none;
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .service-list li {
+      font-size: 14px;
+      color: var(--text-main);
+      font-weight: 500;
+      padding-left: 18px;
+      position: relative;
+    }
+    .service-list li::before {
+      content: "•";
+      color: var(--orange);
+      font-weight: 900;
+      position: absolute;
+      left: 0;
+    }
+
+    /* Banner Showcase */
+    .banner-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(15, 37, 68, 0.05);
+    }
+    .banner-box img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    /* Warranty & Process */
+    .warranty-strip {
+      background: var(--navy);
+      color: #fff;
+      border-radius: 16px;
+      padding: 32px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+      margin-top: 40px;
+    }
+    .warranty-item h4 {
+      font-size: 17px;
+      font-weight: 800;
+      color: #fde68a;
+      margin-bottom: 6px;
+    }
+    .warranty-item p {
+      font-size: 14px;
+      color: #dbeafe;
+    }
+
+    /* CTA & Footer */
+    .cta-section {
+      background: linear-gradient(135deg, #09172c 0%, #153766 100%);
+      color: #fff;
+      text-align: center;
+      padding: 72px 20px;
+    }
+    .cta-section h2 {
+      font-size: clamp(26px, 3.5vw, 36px);
+      font-weight: 900;
+      margin-bottom: 14px;
+    }
+    .cta-section p {
+      font-size: 16px;
+      color: #cbd5e1;
+      max-width: 600px;
+      margin: 0 auto 30px;
+    }
+    .cta-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    footer {
+      background: #071120;
+      color: #94a3b8;
+      padding: 40px 20px;
+      font-size: 13.5px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .footer-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .footer-brand strong {
+      display: block;
+      color: #fff;
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+
+    /* Responsive Media Queries */
+    @media (max-width: 920px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .header-nav {
+        display: none;
+      }
+    }
+    @media (max-width: 600px) {
+      .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      .header-cta-group {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        border-top: 1px solid var(--border);
+        padding-top: 8px;
+      }
+      .port-grid,
+      .standard-checks {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding: 48px 16px 56px;
+      }
+      section {
+        padding: 56px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-inner">
+      <a href="#" class="brand-area">
+        <img src="logo.png" alt="신우아이티 로고" class="brand-logo" onerror="this.style.display='none'" />
+        <div class="brand-divider"></div>
+        <div class="brand-tagline">
+          <strong>고치는 닥터김 · 정리하는 김선장</strong>
+          <span>신우아이티 (SinwooiT) | 인천·부천·수도권</span>
+        </div>
+      </a>
+
+      <nav class="header-nav">
+        <a href="#principles" class="nav-link">시공 원칙</a>
+        <a href="#services" class="nav-link">전문 분야</a>
+        <a href="#warranty" class="nav-link">보증 정책</a>
+        <a href="#contact" class="nav-link">견적 문의</a>
+      </nav>
+
+      <div class="header-cta-group">
+        <a href="https://blog.naver.com/comajac" target="_blank" rel="noopener" class="btn-naver-top">
+          <span class="naver-badge">N</span>
+          <span>시공사례 블로그</span>
+        </a>
+        <div class="header-phones">
+          <a href="tel:010-0000-0000">📞 빠른 전화상담</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-pill">인천 · 부천 · 안산 · 서울 수도권 출장 시공</div>
+        <h1>고치는 닥터김,<br />정리하는 김선장</h1>
+        <p class="hero-desc">
+          단순히 선만 연결하지 않습니다. 1년 뒤, 3년 뒤 유지보수 담당자가 한눈에 알아볼 수 있는
+          <strong>표준화된 배선 설계와 양단 라벨링, 안정적인 네트워크 분리</strong>까지 책임집니다.
+        </p>
+        <div class="hero-tags">
+          <span>#사무실·공장 랜공사</span>
+          <span>#통신랙·단자함 리빌딩</span>
+          <span>#책상하부 선정리</span>
+          <span>#대역분리·VPN·와이파이</span>
+        </div>
+        <div class="hero-btns">
+          <a href="https://blog.naver.com/comajac" target="_blank" rel="noopener" class="btn-primary">
+            실제 현장의 비포 & 애프터 보기 →
+          </a>
+          <a href="#services" class="btn-secondary">
+            주요 시공 분야 확인
+          </a>
+        </div>
+      </div>
+
+      <!-- KIM-SUNJANG STANDARD Card -->
+      <div class="standard-card">
+        <div class="standard-top">
+          <span class="standard-label">SINWOOIT STANDARD</span>
+          <span class="standard-badge">현장 표준 규격</span>
+        </div>
+        <h3>김선장표 통신랙·포트 표준화</h3>
+        <div class="rack-box">
+          <div class="rack-header">
+            <span>양단 식별 라벨링 예시</span>
+            <span>Cat.6 / Fluke 테스트</span>
+          </div>
+          <div class="port-grid">
+            <div class="port-tag">
+              <strong>D01-1</strong>
+              <span>1번 좌석 PC</span>
+            </div>
+            <div class="port-tag">
+              <strong>D01-S1</strong>
+              <span>스위치 1번 포트</span>
+            </div>
+            <div class="port-tag">
+              <strong>AP-01</strong>
+              <span>천장 무선 AP</span>
+            </div>
+            <div class="port-tag">
+              <strong>VOIP-01</strong>
+              <span>인터넷전화 망</span>
+            </div>
+          </div>
+        </div>
+        <div class="standard-checks">
+          <div>기존선 철거 전 양단 라벨링</div>
+          <div>어댑터 전용 PVC 덕트 수납</div>
+          <div>전용 꽈배기벨크로 결속</div>
+          <div>포트 매핑 인수인계서 제공</div>
+        </div>
+        <div class="standard-quote">
+          "케이블타이로 꽉 조이지 않아 다음 작업자도 웃는 시공"
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Principles Section -->
+  <section id="principles" class="bg-light">
+    <div class="section-inner">
+      <span class="section-eyebrow">OUR PRINCIPLES</span>
+      <h2 class="section-title">신우아이티만의 4가지 현장 원칙</h2>
+      <p class="section-desc">
+        겉만 번지르르하게 묶어두는 선정리는 시간이 지나면 오히려 장애의 원인이 됩니다.
+        현장 엔지니어의 시각에서 가장 안전한 기준을 지킵니다.
+      </p>
+
+      <div class="principles-grid">
+        <div class="principle-card">
+          <span class="principle-num">원칙 01</span>
+          <h3>작업 전 양단 선번장 라벨링</h3>
+          <p>기존 선을 무작정 뽑지 않습니다. 출발지(좌석)와 도착지(스위치·패치패널) 양쪽 끝에 고유 번호를 먼저 부여해 장애 위험을 차단합니다.</p>
+        </div>
+        <div class="principle-card">
+          <span class="principle-num">원칙 02</span>
+          <h3>케이블타이 대신 꽈배기벨크로</h3>
+          <p>단선과 피복 손상을 유발하는 케이블타이 압박을 피하고, 탈부착과 증설이 자유로운 전용 벨크로와 여유장(여유 길이)을 확보합니다.</p>
+        </div>
+        <div class="principle-card">
+          <span class="principle-num">원칙 03</span>
+          <h3>어댑터·멀티탭 공중 부양 수납</h3>
+          <p>바닥 먼지와 습기, 발 걸림 사고를 막기 위해 무거운 전원 어댑터와 멀티탭은 전용 PVC 덕트와 트레이 내부에 안전하게 매립합니다.</p>
+        </div>
+        <div class="principle-card">
+          <span class="principle-num">원칙 04</span>
+          <h3>인수인계 포트 맵핑표 제공</h3>
+          <p>시공 완료 후 전 포트 속도 측정 및 통신 테스트를 거친 뒤, 사내 담당자가 바로 활용할 수 있는 포트 배치도를 정리해 드립니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <div class="section-inner">
+      <span class="section-eyebrow">CORE SERVICES</span>
+      <h2 class="section-title">전문 시공 및 진단 분야</h2>
+      <p class="section-desc">
+        소규모 사무실 1회선 증설부터 지식산업센터, 공장, 병의원 다회선 구축까지 규모에 맞는 최적의 솔루션을 제안합니다.
+      </p>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div>
+            <span class="service-tag">정리하는 김선장</span>
+            <h3>통신랙·단자함·책상 하부 선정리</h3>
+            <p>얽혀 있는 허브랙, 통신단자함, 사무실 책상 아래 문어발 배선을 처음부터 다시 설계하듯 깔끔하게 재구축합니다.</p>
+          </div>
+          <ul class="service-list">
+            <li>서버랙 조립 및 패치패널 정밀 결선</li>
+            <li>TPS실·메인 단자함 리빌딩 및 몰딩 마감</li>
+            <li>사무실 책상 하부 전선·멀티탭 일체형 정리</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div>
+            <span class="service-tag">구축하는 신우아이티</span>
+            <h3>사무실·공장·상가 구조화 랜공사</h3>
+            <p>신규 입주 및 인테리어 현장의 동선과 좌석 배치를 고려한 Cat.5e / Cat.6 기가비트 유·무선 네트워크를 구축합니다.</p>
+          </div>
+          <ul class="service-list">
+            <li>천장·벽면·바닥 몰딩 및 UTP 포설 시공</li>
+            <li>기업용 메시 와이파이(AP) 음영지역 해소</li>
+            <li>지식산업센터·물류창고·학원·병의원 맞춤 시공</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div>
+            <span class="service-tag">고치는 닥터김</span>
+            <h3>네트워크 장애 정밀 진단 및 설계</h3>
+            <p>원인 모를 인터넷 끊김, IP 충돌, 사내망 속도 저하, 인터넷전화 통화 품질 문제를 논리적으로 진단하고 해결합니다.</p>
+          </div>
+          <ul class="service-list">
+            <li>사설 IP 대역 분리(VLAN·정적 라우팅) 설계</li>
+            <li>이중 NAT 제거 및 기업용 VPN(지사-본사) 연동</li>
+            <li>PC 점검·업그레이드 및 사내 IT 정기 유지보수</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Banner Showcase -->
+      <div style="margin-top: 48px;">
+        <div class="banner-box">
+          <img src="banner-16.png" alt="신우아이티 고치는 닥터김 정리하는 김선장 안내 배너" onerror="this.parentElement.style.display='none'" />
+        </div>
+      </div>
+
+      <!-- Warranty Strip -->
+      <div id="warranty" class="warranty-strip">
+        <div class="warranty-item">
+          <h4>🛡 설치 장비 1년 무상 보증</h4>
+          <p>신우아이티를 통해 납품·설치된 공유기, 스위칭 허브, AP 등 하드웨어는 1년간 무상 A/S를 지원합니다.</p>
+        </div>
+        <div class="warranty-item">
+          <h4>🔧 시공 작업 1개월 무상 보증</h4>
+          <p>케이블 결선 및 물리적 시공 작업에 대해서는 완료일로부터 1개월간 무상 점검 및 보증을 제공합니다.</p>
+        </div>
+        <div class="warranty-item">
+          <h4>📍 신속 출장 지원 지역</h4>
+          <p>인천 전 지역(서구·남동공단·부평·계양·미추홀·송도), 부천, 시흥, 안산, 서울·경기 수도권 전역 출장 가능합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom CTA -->
+  <section id="contact" class="cta-section">
+    <div class="section-inner">
+      <h2>현장 사진 2~3장만 보내주셔도<br />정확한 진단과 견적 안내가 가능합니다</h2>
+      <p>
+        현재 통신단자함이나 책상 아래 상태를 사진으로 찍어 보내주시면,<br />
+        필요한 작업 범위와 예상 소요 시간을 투명하게 안내해 드립니다.
+      </p>
+      <div class="cta-buttons">
+        <a href="https://blog.naver.com/comajac" target="_blank" rel="noopener" class="btn-primary">
+          네이버 공식 블로그에서 시공사례 확인하기
+        </a>
+        <a href="tel:010-0000-0000" class="btn-secondary">
+          전화 상담 바로 연결
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>신우아이티 (SinwooiT) | 고치는 닥터김 · 정리하는 김선장</strong>
+        <span>사무실·공장·병원 랜공사 · 통신랙 선정리 · 네트워크 유지보수 전문</span>
+      </div>
+      <div>
+        <p>출장 지역: 인천 · 부천 · 안산 · 시흥 · 서울 및 수도권 전역</p>
+        <p style="margin-top: 4px;">© 2026 SinwooiT. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
