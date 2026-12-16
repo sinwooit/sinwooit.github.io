@@ -580,6 +580,9 @@
       color: #fde68a;
       font-size: 18px;
     }
+    .footer-contact a:hover strong {
+      text-decoration: underline;
+    }
 
     @media (max-width: 900px) {
       .hero-inner { grid-template-columns: 1fr; }
@@ -594,7 +597,6 @@
   <header>
     <div class="header-inner">
       <a href="#" class="brand-area">
-        <!-- 로고 이미지 파일명을 logo.png 또는 logo.jpg로 맞춰주세요 -->
         <img src="./logo.png" alt="신우아이티 SinwooiT" class="brand-logo" />
         <div class="brand-divider"></div>
         <div class="brand-tagline">
@@ -920,7 +922,10 @@
             📋 정리된 문의 내용 복사하기
           </button>
           <a href="tel:032-553-2364" class="btn-secondary" style="border: 1px solid #cbd5e1;">
-            📞 바로 전화 상담 (032-553-2364)
+            📞 유선 상담 (032-553-2364)
+          </a>
+          <a href="tel:010-6344-2364" class="btn-secondary" style="border: 1px solid #cbd5e1;">
+            📱 직통 휴대폰 (010-6344-2364)
           </a>
           <a href="https://blog.naver.com/comajac" target="_blank" rel="noopener" class="btn-naver-top" style="padding: 15px 20px;">
             <span class="naver-badge">N</span> 블로그 쪽지·댓글로 보내기 ↗
@@ -930,16 +935,18 @@
     </div>
   </section>
 
+  <!-- 16 Principles Banner -->
+  <section style="max-width: 1200px; margin: 0 auto 48px; padding: 0 20px;">
+    <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08); border: 1px solid #e2e8f0; background: #fff;">
+      <img
+        src="banner-16.png"
+        alt="구조파악에서 문서화까지가 진정한 네트워크공사 및 에러진단입니다 - 신우아이티 닥터김 김선장 김선달 16대 원칙"
+        style="width: 100%; height: auto; display: block;"
+      />
+    </div>
+  </section>
+
   <!-- Footer -->
- <section style="max-width: 1200px; margin: 0 auto 48px; padding: 0 20px;">
-  <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08); border: 1px solid #e2e8f0; background: #fff;">
-    <img
-      src="banner-16.png"
-      alt="구조파악에서 문서화까지가 진정한 네트워크공사 및 에러진단입니다 - 신우아이티 닥터김 김선장 김선달 16대 원칙"
-      style="width: 100%; height: auto; display: block;"
-    />
-  </div>
-</section>
   <footer>
     <div class="footer-inner">
       <div>
@@ -951,7 +958,12 @@
       </div>
       <div class="footer-contact">
         <div>직통 상담 문의</div>
-        <strong>032-553-2364</strong>
+        <div style="margin-top: 4px;">
+          <a href="tel:032-553-2364"><strong>032-553-2364</strong></a>
+        </div>
+        <div style="margin-top: 2px;">
+          <a href="tel:010-6344-2364"><strong>010-6344-2364</strong></a>
+        </div>
       </div>
     </div>
   </footer>
@@ -990,6 +1002,5 @@
 
     updateSummary();
   </script>
-  
 </body>
 </html>
