@@ -72,7 +72,7 @@
     .cta-btns { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; }
     footer { background:#060f1d; color:#94a3b8; padding:36px 20px; font-size:13.5px; }
     .ft { max-width:1160px; margin:0 auto; display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; }
-    .blog-section { background:#fff; }
+    .blog-section { background:#fff; position:relative; overflow:hidden; isolation:isolate; }     .blog-section::before { content:""; position:absolute; width:420px; height:420px; right:-90px; top:-70px; background:url("https://phinf.pstatic.net/contact/20261203_148/1796299450660Dy1F5_PNG/imagegen-3KqSxtZovnxP0y4w.png") center/contain no-repeat; opacity:.10; pointer-events:none; z-index:0; }     .blog-section > .wrap { position:relative; z-index:1; }
     .blog-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
     .blog-card { background:#fff; border:1px solid var(--border); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; transition:transform .2s ease, box-shadow .2s ease; }
     .blog-card:hover { transform:translateY(-4px); box-shadow:0 12px 24px rgba(15,23,42,.1); }
