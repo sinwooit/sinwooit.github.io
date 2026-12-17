@@ -76,8 +76,8 @@
     .blog-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
     .blog-card { background:#fff; border:1px solid var(--border); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; transition:transform .2s ease, box-shadow .2s ease; }
     .blog-card:hover { transform:translateY(-4px); box-shadow:0 12px 24px rgba(15,23,42,.1); }
-    .blog-thumb { display:block; aspect-ratio:16/10; background:linear-gradient(135deg,#dbeafe,#fff7ed); overflow:hidden; }
-    .blog-thumb img { width:100%; height:100%; object-fit:cover; display:block; }
+    .blog-thumb { display:block; aspect-ratio:1/1; background:linear-gradient(135deg,#dbeafe,#fff7ed); overflow:hidden; }
+    .blog-thumb img { width:100%; height:100%; object-fit:contain; display:block; }
     .blog-card-body { padding:18px; display:flex; flex-direction:column; flex:1; }
     .blog-type { color:var(--orange); font-size:11px; font-weight:900; letter-spacing:.04em; margin-bottom:7px; }
     .blog-card-title { color:var(--navy); font-size:16px; line-height:1.45; margin-bottom:10px; }
