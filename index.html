@@ -72,7 +72,21 @@
     .cta-btns { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; }
     footer { background:#060f1d; color:#94a3b8; padding:36px 20px; font-size:13.5px; }
     .ft { max-width:1160px; margin:0 auto; display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+    .blog-section { background:#fff; }
+    .blog-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+    .blog-card { background:#fff; border:1px solid var(--border); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; transition:transform .2s ease, box-shadow .2s ease; }
+    .blog-card:hover { transform:translateY(-4px); box-shadow:0 12px 24px rgba(15,23,42,.1); }
+    .blog-thumb { display:block; aspect-ratio:16/10; background:linear-gradient(135deg,#dbeafe,#fff7ed); overflow:hidden; }
+    .blog-thumb img { width:100%; height:100%; object-fit:cover; display:block; }
+    .blog-card-body { padding:18px; display:flex; flex-direction:column; flex:1; }
+    .blog-type { color:var(--orange); font-size:11px; font-weight:900; letter-spacing:.04em; margin-bottom:7px; }
+    .blog-card-title { color:var(--navy); font-size:16px; line-height:1.45; margin-bottom:10px; }
+    .blog-date { color:var(--muted); font-size:12px; margin-top:auto; }
+    .blog-more { margin-top:24px; text-align:right; color:var(--blue); font-weight:800; font-size:14px; }
+    .blog-empty { grid-column:1/-1; padding:28px; text-align:center; color:var(--muted); border:1px dashed var(--border); border-radius:14px; }
+    @media(max-width:1020px){ .blog-grid{ grid-template-columns:repeat(2,1fr); } }
     @media(max-width:860px){ .hero-grid,.grid-2{ grid-template-columns:1fr; } .hd-right{ align-items:flex-start; } .rack,.checks{ grid-template-columns:1fr; } }
+    @media(max-width:560px){ .blog-grid{ grid-template-columns:1fr; } }
   </style>
 </head>
 <body>
@@ -163,6 +177,17 @@
   </div>
 </section>
 
+<section class="blog-section" id="blog-posts">
+  <div class="wrap">
+    <span class="eyebrow">LATEST BLOG</span>
+    <h2>최근 시공·네트워크 이야기</h2>
+    <p class="desc">네이버 블로그에 새 글을 올리면 최신 글이 자동으로 이곳에 표시됩니다.</p>
+    <div class="blog-grid" data-blog-grid>
+      <div class="blog-empty">최신 글을 불러오는 중입니다.</div>
+    </div>
+    <p class="blog-more"><a href="https://blog.naver.com/comajac" target="_blank" rel="noopener">네이버 블로그에서 더 보기 →</a></p>
+  </div>
+</section>
 <section>
   <div class="wrap">
     <span class="eyebrow">WHY SINWOOIT</span>
@@ -238,5 +263,32 @@
   </div>
 </footer>
 
+<script>
+  (async function loadLatestBlogPosts() {
+    const grid = document.querySelector('[data-blog-grid]');
+    if (!grid) return;
+    try {
+      const response = await fetch('blog-posts.json?ts=' + Date.now(), { cache: 'no-store' });
+      if (!response.ok) throw new Error('blog-posts.json ' + response.status);
+      const data = await response.json();
+      const posts = Array.isArray(data.posts) ? data.posts.slice(0, 4) : [];
+      if (!posts.length) throw new Error('No posts');
+      grid.innerHTML = posts.map(post => `
+        <a class="blog-card" href="${post.url}" target="_blank" rel="noopener">
+          <span class="blog-thumb">${post.image ? `<img src="${post.image}" alt="${post.title}" loading="lazy" referrerpolicy="no-referrer">` : ''}</span>
+          <span class="blog-card-body">
+            <span class="blog-type">${post.type === 'network' ? '네트워크 관련' : '선정리 관련'}</span>
+            <span class="blog-card-title">${post.title}</span>
+            <span class="blog-date">${post.date}</span>
+          </span>
+        </a>`).join('');
+    } catch (error) {
+      grid.innerHTML = '<div class="blog-empty">최신 글을 잠시 불러오지 못했습니다. 네이버 블로그에서 확인해 주세요.</div>';
+      console.warn('Latest blog posts unavailable:', error);
+    }
+  })();
+</script>
 </body>
 </html>
+
+
