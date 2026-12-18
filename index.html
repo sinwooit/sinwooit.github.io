@@ -84,7 +84,7 @@
     .diagnosis-steps { margin-top:18px; border:1px solid var(--border); border-radius:10px; overflow:hidden; background:#f8fafc; }
     .diagnosis-steps img { display:block; width:100%; height:auto; }
     .banner { margin-top:36px; text-align:center; background:#fff; border:1px solid var(--border); border-radius:14px; padding:16px; }
-    .banner img { max-width:100%; height:auto; border-radius:8px; }
+    .banner img { max-width:100%; height:auto; border-radius:8px; }     .banner-mobile-grid { display:none; }     .mobile-tile { position:relative; overflow:hidden; aspect-ratio:1.338/1; background:#fff; border-radius:6px; }     .mobile-tile img { position:absolute; width:805.6%; max-width:none !important; height:auto; left:var(--left); top:var(--top); border-radius:0 !important; }
     .warranty { margin-top:28px; background:var(--navy); color:#fff; border-radius:14px; padding:28px; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; }
     .warranty h4 { color:#fde68a; font-size:16px; margin-bottom:5px; }
     .warranty p { color:#dbeafe; font-size:13.5px; }
@@ -108,7 +108,7 @@
     .blog-empty { grid-column:1/-1; padding:28px; text-align:center; color:var(--muted); border:1px dashed var(--border); border-radius:14px; }
     @media(max-width:1020px){ .blog-grid{ grid-template-columns:repeat(2,1fr); } }
     @media(max-width:860px){ .hero-grid,.grid-2{ grid-template-columns:1fr; } .hd-right{ align-items:flex-start; } .rack,.checks{ grid-template-columns:1fr; } }
-    @media(max-width:560px){ .blog-grid{ grid-template-columns:1fr; } }
+    @media(max-width:560px){ .blog-grid{ grid-template-columns:1fr; } .banner > img{ display:none; } .banner-mobile-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:4px; } }
   </style>
 </head>
 <body>
@@ -255,7 +255,7 @@
       <div class="card"><span class="step-badge">STEP 04</span><h3>전수 테스트 및 인수인계</h3><p>전 포트 기가비트 속도를 검증하고 포트 배치도를 정리해 전달드립니다.</p></div>
     </div>
     <div class="banner">
-      <img src="banner-16.png" alt="신우아이티 고치는 닥터김 정리하는 김선장 안내 배너" onerror="this.parentElement.style.display='none'" />
+      <img src="banner-16.png" alt="신우아이티 고치는 닥터김 정리하는 김선장 안내 배너" onerror="this.parentElement.style.display='none'" />       <div class="banner-mobile-grid" aria-label="모바일 4열 4행 안내 그림">       <div class="mobile-tile" style="--left:-2.97%;--top:-72.96%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       <div class="mobile-tile" style="--left:-102.97%;--top:-72.96%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       <div class="mobile-tile" style="--left:-202.97%;--top:-72.96%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       <div class="mobile-tile" style="--left:-302.97%;--top:-72.96%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       <div class="mobile-tile" style="--left:-402.97%;--top:-72.96%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       <div class="mobile-tile" style="--left:-502.97%;--top:-72.96%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       <div class="mobile-tile" style="--left:-602.97%;--top:-72.96%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       <div class="mobile-tile" style="--left:-702.97%;--top:-72.96%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       <div class="mobile-tile" style="--left:-2.97%;--top:-173.70%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       <div class="mobile-tile" style="--left:-102.97%;--top:-173.70%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       <div class="mobile-tile" style="--left:-202.97%;--top:-173.70%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       <div class="mobile-tile" style="--left:-302.97%;--top:-173.70%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       <div class="mobile-tile" style="--left:-402.97%;--top:-173.70%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       <div class="mobile-tile" style="--left:-502.97%;--top:-173.70%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       <div class="mobile-tile" style="--left:-602.97%;--top:-173.70%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       <div class="mobile-tile" style="--left:-702.97%;--top:-173.70%;"><img src="banner-16.png" alt="" aria-hidden="true" /></div>       </div>
     </div>
     <div class="warranty">
       <div><h4>🛡 설치 하드웨어 1년 무상 보증</h4><p>납품·설치된 공유기, 허브, 무선 AP 등 장비는 1년간 무상 A/S를 지원합니다.</p></div>
