@@ -1,0 +1,105 @@
+name: Update Naver blog posts
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-naver-blog-posts
+  cancel-in-progress: true
+
+jobs:
+  update-blog-posts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Fetch RSS and update blog-posts.json
+        env:
+          RSS_URL: https://rss.blog.naver.com/comajac.xml
+        run: |
+          python - <<'PY'
+          import datetime as dt
+          import html
+          import json
+          import os
+          import re
+          import urllib.request
+          import xml.etree.ElementTree as ET
+
+          request = urllib.request.Request(
+              os.environ["RSS_URL"],
+              headers={"User-Agent": "Mozilla/5.0"},
+          )
+          with urllib.request.urlopen(request, timeout=30) as response:
+              root = ET.fromstring(response.read())
+
+          now = dt.datetime.now(dt.timezone.utc)
+          cutoff = now - dt.timedelta(minutes=30)
+          channel = root.find("channel")
+          posts = []
+
+          for item in channel.findall("item") if channel is not None else []:
+              title = (item.findtext("title") or "").strip()
+              url = (item.findtext("link") or "").strip()
+              pub_date = (item.findtext("pubDate") or "").strip()
+              if not title or not url or not pub_date:
+                  continue
+
+              try:
+                  published = dt.datetime.strptime(
+                      pub_date, "%a, %d %b %Y %H:%M:%S %z"
+                  )
+              except ValueError:
+                  continue
+
+              if published.astimezone(dt.timezone.utc) > cutoff:
+                  continue
+
+              description = item.findtext("description") or ""
+              image_match = re.search(
+                  r'<img[^>]+src=["\']([^"\']+)', description, re.IGNORECASE
+              )
+              image = html.unescape(image_match.group(1)) if image_match else ""
+              category = (item.findtext("category") or "기타").strip()
+              post_type = (
+                  "network" if "네트워크" in category
+                  else "cable" if "선정리" in category
+                  else "other"
+              )
+
+              posts.append({
+                  "title": html.unescape(title),
+                  "url": url,
+                  "category": category,
+                  "pubDate": pub_date,
+                  "image": image,
+                  "type": post_type,
+                  "date": f"{published.year}년 {published.month}월 {published.day}일",
+              })
+
+          payload = {
+              "source": "https://blog.naver.com/comajac",
+              "updatedAt": now.isoformat().replace("+00:00", "Z"),
+              "posts": posts[:4],
+          }
+          with open("blog-posts.json", "w", encoding="utf-8") as file:
+              json.dump(payload, file, ensure_ascii=False, indent=2)
+          PY
+
+      - name: Commit updated posts
+        run: |
+          if git diff --quiet -- blog-posts.json; then
+            echo "No blog changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add blog-posts.json
+          git commit -m "chore: update Naver blog posts"
+          git push
