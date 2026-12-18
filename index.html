@@ -1,1 +1,363 @@
-꽈배기벨크로로<span style="font-size:1.15em;">꽈배기벨크로</span>span>로
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>신우아이티 | 고치는 닥터김 · 정리하는 김선장 - 인천·부천·수도권 랜공사·선정리</title>
+  <meta name="description" content="인천·부천·시흥·안산·서울 수도권 사무실·공장·병원 랜공사, 통신랙·단자함 선정리, 네트워크 장애 정밀 진단 전문 신우아이티입니다." />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root { --navy:#0b1e3b; --blue:#1d4ed8; --orange:#f37021; --bg:#f8fafc; --text:#0f172a; --muted:#475569; --border:#e2e8f0; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Noto Sans KR',sans-serif; color:var(--text); line-height:1.6; word-break:keep-all; }
+    a { text-decoration:none; color:inherit; }
+    header { position:sticky; top:0; z-index:99; background:#fff; border-bottom:1px solid var(--border); }
+    .wrap { max-width:1160px; margin:0 auto; padding:0 20px; }
+    .hd { display:flex; align-items:center; justify-content:space-between; padding:12px 20px; gap:12px; flex-wrap:wrap; }
+    .brand { display:flex; align-items:center; gap:12px; }
+    .brand img { height:40px; }
+    .brand strong { display:block; font-size:15px; font-weight:900; color:var(--navy); }
+    .brand span { font-size:12px; color:var(--muted); }
+    .hd-right { display:flex; flex-direction:column; align-items:flex-end; gap:5px; }
+    .btn-blog { background:var(--navy); color:#fff; padding:7px 14px; border-radius:7px; font-size:13px; font-weight:700; display:inline-flex; align-items:center; gap:6px; }
+    .n-badge { background:#03c75a; color:#fff; font-size:11px; font-weight:900; padding:1px 5px; border-radius:3px; }
+    .phones { font-size:13.5px; font-weight:800; color:var(--navy); display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+    .phones a:hover { color:var(--orange); text-decoration:underline; }
+    .hero { background:linear-gradient(135deg,#0b1e3b,#173b70); color:#fff; padding:68px 0; }
+    .hero-grid { display:grid; grid-template-columns:1.15fr 0.85fr; gap:36px; align-items:center; }
+    .pill { display:inline-block; background:rgba(255,255,255,0.12); padding:5px 14px; border-radius:99px; font-size:13px; margin-bottom:16px; }
+    .hero h1 { font-size:clamp(30px,4vw,46px); font-weight:900; line-height:1.25; margin-bottom:16px; }
+    .hero h1 em { font-style:normal; color:#fdba74; }
+    .hero p { color:#dbeafe; font-size:16px; margin-bottom:24px; }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:28px; }
+    .tags span { background:rgba(255,255,255,0.1); padding:5px 11px; border-radius:6px; font-size:13px; font-weight:600; }
+    .btns { display:flex; flex-wrap:wrap; gap:12px; }
+    .btn-main { background:var(--orange); color:#fff; padding:14px 22px; border-radius:9px; font-weight:800; font-size:15px; display:inline-block; }
+    .btn-sub { background:#fff; color:var(--navy); padding:14px 20px; border-radius:9px; font-weight:800; font-size:15px; display:inline-block; }
+    .message-consult-btn { border:0; cursor:pointer; font-family:inherit; }
+    .blog-more { display:flex; justify-content:flex-end; align-items:center; gap:12px; flex-wrap:wrap; }
+    .message-dialog { width:min(92vw,560px); border:0; border-radius:16px; padding:0; color:var(--text); box-shadow:0 24px 70px rgba(15,23,42,.25); }
+    .message-dialog::backdrop { background:rgba(2,6,23,.58); }
+    .message-form { padding:26px; }
+    .message-form-head { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
+    .message-form h3 { color:var(--navy); font-size:24px; margin-top:2px; }
+    .message-close { border:0; background:transparent; color:var(--muted); font-size:28px; line-height:1; cursor:pointer; padding:0 4px; }
+    .message-help { color:var(--muted); font-size:14px; margin:8px 0 20px; }
+    .message-field { display:flex; flex-direction:column; gap:6px; color:var(--navy); font-size:14px; font-weight:800; margin-top:14px; }
+    .message-field input, .message-field textarea { width:100%; border:1px solid var(--border); border-radius:8px; padding:11px 12px; font:inherit; font-weight:400; color:var(--text); background:#fff; }
+    .message-field textarea { min-height:110px; resize:vertical; }
+    .message-field input:focus, .message-field textarea:focus { outline:2px solid rgba(29,78,216,.2); border-color:var(--blue); }
+    .message-actions { display:flex; justify-content:flex-end; gap:10px; margin-top:22px; }
+    .message-actions .btn-main, .message-actions .btn-sub { border:0; cursor:pointer; font-family:inherit; }
+
+    .spec { background:rgba(9,23,44,0.8); border:1px solid rgba(147,197,253,0.3); border-radius:16px; padding:24px; }
+    .spec h3 { font-size:19px; margin:8px 0 14px; }
+    .rack { background:#061020; padding:14px; border-radius:10px; display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:14px; font-size:12.5px; }
+    .rack div { background:rgba(255,255,255,0.07); border-left:3px solid var(--orange); padding:7px 9px; border-radius:5px; display:flex; justify-content:space-between; }
+    .rack strong { color:#fde68a; font-family:monospace; }
+    .checks { display:grid; grid-template-columns:1fr 1fr; gap:7px; font-size:13px; color:#e2e8f0; margin-bottom:12px; }
+    .checks div::before { content:"✔ "; color:#4ade80; font-weight:900; }
+    .quote { background:rgba(243,112,33,0.18); color:#fed7aa; padding:9px; border-radius:7px; font-size:13px; font-weight:700; text-align:center; }
+    section { padding:68px 0; }
+    .bg-soft { background:var(--bg); position:relative; overflow:hidden; isolation:isolate; }     .bg-soft::after { content:""; position:absolute; width:160px; height:160px; left:24px; bottom:26px; background:url("https://phinf.pstatic.net/contact/20261203_148/1796299450660Dy1F5_PNG/imagegen-3KqSxtZovnxP0y4w.png") center/contain no-repeat; opacity:.06; pointer-events:none; z-index:0; }     .bg-soft > .wrap { position:relative; z-index:1; }
+    .eyebrow { color:var(--orange); font-size:12px; font-weight:800; letter-spacing:0.08em; display:block; margin-bottom:6px; }
+    h2 { font-size:clamp(24px,3vw,34px); font-weight:900; color:var(--navy); margin-bottom:12px; }
+    .desc { color:var(--muted); font-size:15.5px; margin-bottom:36px; max-width:700px; }
+    .grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+    .grid-4 { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
+    .card { background:#fff; border:1px solid var(--border); border-radius:14px; padding:26px; }
+    .card h3 { font-size:20px; font-weight:800; color:var(--navy); margin-bottom:10px; }
+    .card ul { list-style:none; margin-top:14px; padding-top:14px; border-top:1px solid var(--border); display:flex; flex-direction:column; gap:8px; font-size:14px; font-weight:600; }
+    .card li::before { content:"▸ "; color:var(--orange); font-weight:900; }
+    .bad { background:#fef2f2; border:1px solid #fecaca; border-radius:14px; padding:26px; }
+    .good { background:#f0fdf4; border:2px solid #86efac; border-radius:14px; padding:26px; }
+    .bad h4 { color:#b91c1c; font-size:18px; margin-bottom:12px; }
+    .good h4 { color:#15803d; font-size:18px; margin-bottom:12px; }
+    .comparison-note { color:var(--muted); font-size:14px; font-weight:800; margin-top:-8px; margin-bottom:12px; }
+    .standard-callout { margin:-18px 0 32px; padding:14px 18px; background:#fff7ed; border-left:4px solid var(--orange); border-radius:8px; color:var(--navy); font-size:17px; font-weight:900; }
+    .standard-callout .key { color:var(--orange); }
+    .bad ul, .good ul { list-style:none; display:flex; flex-direction:column; gap:9px; font-size:14.5px; }
+    .bad li::before { content:"✕ "; color:#dc2626; font-weight:900; }
+    .good li::before { content:"✔ "; color:#16a34a; font-weight:900; }
+    .step-badge { background:#fff7ed; color:var(--orange); font-size:12px; font-weight:900; padding:3px 9px; border-radius:5px; display:inline-block; margin-bottom:10px; }
+    .expert-badge { font-size:16px; padding:5px 11px; }
+    .diagnosis-steps { margin-top:18px; border:1px solid var(--border); border-radius:10px; overflow:hidden; background:#f8fafc; }
+    .diagnosis-steps img { display:block; width:100%; height:auto; }
+    .banner { margin-top:36px; text-align:center; background:#fff; border:1px solid var(--border); border-radius:14px; padding:16px; }
+    .banner img { max-width:100%; height:auto; border-radius:8px; }
+    .warranty { margin-top:28px; background:var(--navy); color:#fff; border-radius:14px; padding:28px; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; }
+    .warranty h4 { color:#fde68a; font-size:16px; margin-bottom:5px; }
+    .warranty p { color:#dbeafe; font-size:13.5px; }
+    .cta { background:linear-gradient(135deg,#09172c,#153766); color:#fff; text-align:center; padding:68px 20px; }
+    .cta h2 { color:#fff; margin-bottom:12px; }
+    .cta p { color:#cbd5e1; margin-bottom:28px; }
+    .cta-btns { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; }
+    footer { background:#060f1d; color:#94a3b8; padding:36px 20px; font-size:13.5px; }
+    .ft { max-width:1160px; margin:0 auto; display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+    .blog-section { background:#fff; position:relative; overflow:hidden; isolation:isolate; }     .blog-section::before { content:""; position:absolute; width:190px; height:190px; right:28px; top:34px; background:url("https://phinf.pstatic.net/contact/20261203_148/1796299450660Dy1F5_PNG/imagegen-3KqSxtZovnxP0y4w.png") center/contain no-repeat; opacity:.08; pointer-events:none; z-index:0; }     .blog-section > .wrap { position:relative; z-index:1; }
+    .blog-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+    .blog-card { background:#fff; border:1px solid var(--border); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; transition:transform .2s ease, box-shadow .2s ease; }
+    .blog-card:hover { transform:translateY(-4px); box-shadow:0 12px 24px rgba(15,23,42,.1); }
+    .blog-thumb { display:block; aspect-ratio:1/1; background:linear-gradient(135deg,#dbeafe,#fff7ed); overflow:hidden; }
+    .blog-thumb img { width:100%; height:100%; object-fit:contain; display:block; }
+    .blog-card-body { padding:18px; display:flex; flex-direction:column; flex:1; }
+    .blog-type { color:var(--orange); font-size:11px; font-weight:900; letter-spacing:.04em; margin-bottom:7px; }
+    .blog-card-title { color:var(--navy); font-size:16px; line-height:1.45; margin-bottom:10px; }
+    .blog-date { color:var(--muted); font-size:12px; margin-top:auto; }
+    .blog-more { margin-top:24px; text-align:right; color:var(--blue); font-weight:800; font-size:14px; }
+    .blog-empty { grid-column:1/-1; padding:28px; text-align:center; color:var(--muted); border:1px dashed var(--border); border-radius:14px; }
+    @media(max-width:1020px){ .blog-grid{ grid-template-columns:repeat(2,1fr); } }
+    @media(max-width:860px){ .hero-grid,.grid-2{ grid-template-columns:1fr; } .hd-right{ align-items:flex-start; } .rack,.checks{ grid-template-columns:1fr; } }
+    @media(max-width:560px){ .blog-grid{ grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a href="#" class="brand">
+      <img src="logo.png" alt="신우아이티 로고" onerror="this.style.display='none'" />
+      <div>
+        <strong>고치는 닥터김 · 정리하는 김선장</strong>
+        <span>신우아이티 (SinwooiT) | 인천·부천·수도권</span>
+      </div>
+    </a>
+    <div class="hd-right">
+      <button type="button" class="btn-blog message-consult-btn">메시지 상담</button>
+      <div class="phones">
+        <a href="tel:010-6344-2364">📱 모바일 010-6344-2364</a>
+        <span>|</span>
+        <a href="tel:032-553-2364">☎ 일반전화 032-553-2364</a>
+        <span>|</span>
+        <a href="mailto:comajac@naver.com">✉ comajac@naver.com</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="pill">인천·부천·시흥·안산·서울 및 수도권 출장 시공</div>
+      <h1>고치는 <em>닥터김</em>,<br />정리하는 <em>김선장</em></h1>
+      <p>보이지 않는 곳까지 표준으로 설계합니다. 양단 선번장 라벨링, 대역 분리 네트워크 설계, 유지보수가 쉬운 배선 구조까지 책임집니다.</p>
+      <div class="tags">
+        <span>#사무실·공장 랜공사</span><span>#통신랙·단자함 리빌딩</span><span>#책상하부 선정리</span><span>#사내 전수조사</span>
+      </div>
+      <div class="btns">
+        <a href="https://blog.naver.com/comajac" target="_blank" rel="noopener" class="btn-main">실제 현장 비포 & 애프터 보기 →</a>
+        <a href="#work" class="btn-sub">전문 분야 확인</a>
+        <button type="button" class="btn-sub message-consult-btn">메시지 상담</button>
+      </div>
+    </div>
+    <div class="spec">
+      <span style="color:#93c5fd;font-size:12px;font-weight:800;">SINWOOIT STANDARD</span>
+      <h3>김선장표 통신랙 · 포트 표준화</h3>
+      <div class="rack">
+        <div><strong>D01-1</strong><span>1번 좌석 PC</span></div>
+        <div><strong>D01-S1</strong><span>허브 1번 포트</span></div>
+        <div><strong>AP-01</strong><span>천장 무선 AP</span></div>
+        <div><strong>VOIP-01</strong><span>인터넷전화 망</span></div>
+      </div>
+      <div class="checks">
+        <div>철거 전 양단 라벨링</div>
+        <div>어댑터 전용 덕트 수납</div>
+        <div>자체 제작 꽈배기벨크로</div>
+        <div>포트 맵핑표 인수인계</div>
+      </div>
+      <div class="quote">"케이블타이 사용을 자제하고 자체 개발한 <span style="font-size:1.15em;">꽈배기벨크로</span>로 다음 작업자도 웃는 시공"</div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="bg-soft">
+  <div class="wrap">
+    <span class="eyebrow">TWO-TRACK EXPERTISE</span>
+    <h2>고치는 닥터김과 정리하는 김선장의 시너지</h2>
+    <p class="desc">물리적 배선 정리와 논리적 네트워크 설계를 현장에서 한 번에 해결합니다.</p>
+    <div class="grid-2">
+      <div class="card">
+        <span class="step-badge expert-badge">네트워크 주치의 · 닥터김</span>
+        <h3>네트워크 장애 정밀 진단 및 기업망 설계</h3>
+        <p>사내 전수조사를 통해 원인 모를 인터넷 끊김, IP 충돌, 인터넷전화 품질 저하 문제를 논리적·물리적으로 해결하고 정리된 문서를 고객사에 전달합니다.</p>
+        <div class="diagnosis-steps"><img src="network-error-5-steps.png" alt="네트워크 에러를 잡는 5단계: 점검, 진단, 정리, 검수, 문서화" loading="lazy" /></div>
+        <ul>
+          <li>기업용 무선 AP 음영지역 해소 및 로밍 최적화</li>
+          <li>업무용 PC 진단 · 업그레이드 및 사내 IT 정기 유지보수</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="step-badge expert-badge">선정리 장인 · 김선장</span>
+        <h3>표준화 구조화 랜공사 및 통신랙·책상 정리</h3>
+        <p>얽혀 있는 허브랙, 단자함, 책상 하부 문어발 배선을 표준 규격대로 깔끔하게 재구축합니다. 실용신안 출원 중인 꽈배기 벨크로를 이용해 기준선을 따라 배선의 방향과 간격을 맞추는 표준 선정리로, 유지보수와 증설이 쉬운 구조를 만듭니다.</p>
+        <div class="diagnosis-steps"><img src="cable-organization-5-steps.png" alt="선정리 5단계: 구조파악, 라벨링, 선 뽑기, 선 정렬, 마무리" loading="lazy" /></div>
+        <ul>
+          <li>사무실 · 지식산업센터 · 공장 · 병의원 Cat.6 기가비트 랜공사</li>
+          <li>노후 허브랙 · TPS실 통신단자함 철거 및 리빌딩</li>
+          <li>책상 하부 전선 · 멀티탭 · 어댑터 공중 부양 덕트 매립</li>
+          <li>전 포트 회선 테스터기 검증 및 라벨링 · 배치도 제공</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blog-section" id="blog-posts">
+  <div class="wrap">
+    <span class="eyebrow">LATEST BLOG</span>
+    <h2>최근 시공·네트워크 이야기</h2>
+    <p class="desc">네이버 블로그에 새 글을 올리면 최신 글이 자동으로 이곳에 표시됩니다.</p>
+    <div class="blog-grid" data-blog-grid>
+      <div class="blog-empty">최신 글을 불러오는 중입니다.</div>
+    </div>
+    <div class="blog-more"><a href="https://blog.naver.com/comajac" target="_blank" rel="noopener">네이버 블로그에서 더 보기 →</a><button type="button" class="btn-sub message-consult-btn">메시지 상담</button></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <span class="eyebrow">WHY SINWOOIT</span>
+    <h2>일반 막선 시공 vs 김선장 표준 시공</h2>
+    <p class="desc">당장 선만 숨기는 임시방편 작업은 추후 장애 복구와 증설 시 큰 비용으로 돌아옵니다.</p>
+    <p class="standard-callout"><span class="key">기준선</span>을 만들면 선이 갈 길이 생기고, <span class="key">기준선</span>이 없으면 선은 갈 길을 잃습니다.</p>
+    <div class="grid-2">
+      <div class="bad">
+        <h4>일반 저가형 · 임시방편 시공</h4>
+        <p class="comparison-note">(기준선 없는 선정리)</p>
+        <ul>
+          <li>라벨링 없이 선을 뽑았다 꽂아 장애 시 원인 파악 불가</li>
+          <li>케이블타이로 강하게 조여 내부 구리선 단선 및 속도 저하</li>
+          <li>어댑터와 멀티탭이 바닥 먼지 속에 방치되어 화재 위험</li>
+          <li>선 여유장이 없어 좌석 배치 변경 시 전체 재시공 필요</li>
+        </ul>
+      </div>
+      <div class="good">
+        <h4>신우아이티 (닥터김 & 김선장) 표준 시공</h4>
+        <p class="comparison-note">(기준선 선정리)</p>
+        <ul>
+          <li>철거 전 출발지(좌석)와 도착지(스위치) 양단 고유번호 라벨링</li>
+          <li>자체 제작 꽈배기벨크로 사용으로 피복 보호 및 손쉬운 증설</li>
+          <li>전용 PVC 덕트 내부에 어댑터와 멀티탭 안전 수납</li>
+          <li>자리 이동을 계산한 여유장 확보 및 포트 맵핑표 인수인계</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-soft">
+  <div class="wrap">
+    <span class="eyebrow">4 PRINCIPLES</span>
+    <h2>신우아이티 4단계 현장 시공 원칙</h2>
+    <div class="grid-4">
+      <div class="card"><span class="step-badge">STEP 01</span><h3>선 진단 및 양단 라벨링</h3><p>기존 회선 구조를 파악하고 케이블 양쪽 끝에 식별 번호를 먼저 부착합니다.</p></div>
+      <div class="card"><span class="step-badge">STEP 02</span><h3>동선 최적화 및 몰딩 포설</h3><p>사무실 이동 동선을 해치지 않도록 벽면·바닥·천장 경로를 깔끔히 마감합니다.</p></div>
+      <div class="card"><span class="step-badge">STEP 03</span><h3>덕트 수납 및 벨크로 결속</h3><p>어댑터는 덕트에 숨기고 랜선은 꽈배기벨크로로 간격을 맞춰 정갈하게 묶습니다.</p></div>
+      <div class="card"><span class="step-badge">STEP 04</span><h3>전수 테스트 및 인수인계</h3><p>전 포트 기가비트 속도를 검증하고 포트 배치도를 정리해 전달드립니다.</p></div>
+    </div>
+    <div class="banner">
+      <img src="banner-16.png" alt="신우아이티 고치는 닥터김 정리하는 김선장 안내 배너" onerror="this.parentElement.style.display='none'" />
+    </div>
+    <div class="warranty">
+      <div><h4>🛡 설치 하드웨어 1년 무상 보증</h4><p>납품·설치된 공유기, 허브, 무선 AP 등 장비는 1년간 무상 A/S를 지원합니다.</p></div>
+      <div><h4>🔧 시공 작업 1개월 무상 A/S</h4><p>케이블 결선 및 물리적 시공 작업은 완료일 기준 1개월간 무상 점검을 보장합니다.</p></div>
+      <div><h4>📍 인천 · 부천 · 수도권 출장</h4><p>인천 전 지역, 부천, 시흥, 안산, 서울 및 경기 수도권 전역 신속 출장 가능합니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>현장 사진 2~3장만 보내주셔도 정확한 견적이 가능합니다</h2>
+    <p>통신단자함이나 책상 아래 상태를 찍어 보내주시면 작업 범위와 비용을 투명하게 안내해 드립니다.</p>
+    <div class="cta-btns">
+      <a href="https://blog.naver.com/comajac" target="_blank" rel="noopener" class="btn-main">네이버 블로그 시공사례 보기</a>
+      <button type="button" class="btn-sub message-consult-btn">메시지 상담</button>
+      <a href="tel:010-6344-2364" class="btn-sub">📱 전화상담 바로연결 (모바일) 010-6344-2364</a>
+      <a href="tel:032-553-2364" class="btn-sub">☎ 일반전화 032-553-2364</a>
+    </div>
+  </div>
+</section>
+
+
+<dialog class="message-dialog" id="message-dialog" aria-labelledby="message-dialog-title">
+  <form class="message-form" id="message-form">
+    <div class="message-form-head">
+      <div><span class="eyebrow">MESSAGE CONSULTATION</span><h3 id="message-dialog-title">메시지 상담</h3></div>
+      <button type="button" class="message-close" data-close-message aria-label="상담창 닫기">×</button>
+    </div>
+    <p class="message-help">작성 후 문자 앱이 열립니다. 현장 사진은 문자 앱에서 함께 보내 주세요.</p>
+    <label class="message-field">상호 혹은 성함<input name="customer" required placeholder="상호 또는 성함을 입력해 주세요" /></label>
+    <label class="message-field">주소<input name="address" required placeholder="시공 현장 주소를 입력해 주세요" /></label>
+    <label class="message-field">상담할 내용<textarea name="details" required placeholder="필요한 시공이나 현재 상황을 입력해 주세요"></textarea></label>
+    <label class="message-field">견적 희망 일자<input name="preferredDate" required placeholder="예: 2026년 12월 25일" /></label>
+    <div class="message-actions"><button type="button" class="btn-sub" data-close-message>취소</button><button type="submit" class="btn-main">문자 메시지 작성</button></div>
+  </form>
+</dialog>
+
+<footer>
+  <div class="ft">
+    <div>
+      <strong style="color:#fff;font-size:16px;display:block;margin-bottom:5px;">신우아이티 (SinwooiT) | 고치는 닥터김 · 정리하는 김선장</strong>
+      <span>사무실·공장·병원 랜공사 · 통신랙 선정리 · 네트워크 장애 진단 및 유지보수</span>
+      <p style="color:#e2e8f0;margin-top:6px;font-weight:700;">상담 문의: 모바일 010-6344-2364 | 일반전화 032-553-2364 | 이메일 <a href="mailto:comajac@naver.com">comajac@naver.com</a></p>
+    </div>
+    <div>
+      <p>출장 지역: 인천 · 부천 · 안산 · 시흥 · 서울 및 경기 수도권 전역</p>
+      <p style="margin-top:4px;">© 2026 SinwooiT. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function setupMessageConsultation() {
+    const dialog = document.getElementById('message-dialog');
+    const form = document.getElementById('message-form');
+    if (!dialog || !form) return;
+    document.querySelectorAll('.message-consult-btn').forEach(button => {
+      button.addEventListener('click', () => {
+        if (typeof dialog.showModal === 'function') dialog.showModal();
+        else dialog.setAttribute('open', '');
+      });
+    });
+    document.querySelectorAll('[data-close-message]').forEach(button => button.addEventListener('click', () => dialog.close()));
+    dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const data = new FormData(form);
+      const body = [
+        '[신우아이티 메시지 상담]',
+        '상호 혹은 성함: ' + data.get('customer'),
+        '주소: ' + data.get('address'),
+        '상담할 내용: ' + data.get('details'),
+        '견적 희망 일자: ' + data.get('preferredDate')
+      ].join('\n');
+      window.location.href = 'sms:010-6344-2364?body=' + encodeURIComponent(body);
+    });
+  })();
+  (async function loadLatestBlogPosts() {
+    const grid = document.querySelector('[data-blog-grid]');
+    if (!grid) return;
+    try {
+      const response = await fetch('blog-posts.json?ts=' + Date.now(), { cache: 'no-store' });
+      if (!response.ok) throw new Error('blog-posts.json ' + response.status);
+      const data = await response.json();
+      const posts = Array.isArray(data.posts) ? data.posts.slice(0, 4) : [];
+      if (!posts.length) throw new Error('No posts');
+      grid.innerHTML = posts.map(post => `
+        <a class="blog-card" href="${post.url}" target="_blank" rel="noopener">
+          <span class="blog-thumb">${post.image ? `<img src="${post.image}" alt="${post.title}" loading="lazy" referrerpolicy="no-referrer">` : ''}</span>
+          <span class="blog-card-body">
+            <span class="blog-type">${post.type === 'network' ? '네트워크 관련' : '선정리 관련'}</span>
+            <span class="blog-card-title">${post.title}</span>
+            <span class="blog-date">${post.date}</span>
+          </span>
+        </a>`).join('');
+    } catch (error) {
+      grid.innerHTML = '<div class="blog-empty">최신 글을 잠시 불러오지 못했습니다. 네이버 블로그에서 확인해 주세요.</div>';
+      console.warn('Latest blog posts unavailable:', error);
+    }
+  })();
+</script>
+</body>
+</html>
+
