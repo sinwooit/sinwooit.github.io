@@ -85,11 +85,7 @@ jobs:
 
           network_posts = [post for post in posts if post["type"] == "network"][:3]
           cable_posts = [post for post in posts if post["type"] == "cable"][:1]
-          new_posts = sorted(
-              network_posts + cable_posts,
-              key=lambda post: post["pubDate"],
-              reverse=True,
-          )
+          new_posts = network_posts + cable_posts
           try:
               with open("blog-posts.json", encoding="utf-8") as file:
                   existing = json.load(file)
