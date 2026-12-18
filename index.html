@@ -34,6 +34,22 @@
     .btns { display:flex; flex-wrap:wrap; gap:12px; }
     .btn-main { background:var(--orange); color:#fff; padding:14px 22px; border-radius:9px; font-weight:800; font-size:15px; display:inline-block; }
     .btn-sub { background:#fff; color:var(--navy); padding:14px 20px; border-radius:9px; font-weight:800; font-size:15px; display:inline-block; }
+    .message-consult-btn { border:0; cursor:pointer; font-family:inherit; }
+    .blog-more { display:flex; justify-content:flex-end; align-items:center; gap:12px; flex-wrap:wrap; }
+    .message-dialog { width:min(92vw,560px); border:0; border-radius:16px; padding:0; color:var(--text); box-shadow:0 24px 70px rgba(15,23,42,.25); }
+    .message-dialog::backdrop { background:rgba(2,6,23,.58); }
+    .message-form { padding:26px; }
+    .message-form-head { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
+    .message-form h3 { color:var(--navy); font-size:24px; margin-top:2px; }
+    .message-close { border:0; background:transparent; color:var(--muted); font-size:28px; line-height:1; cursor:pointer; padding:0 4px; }
+    .message-help { color:var(--muted); font-size:14px; margin:8px 0 20px; }
+    .message-field { display:flex; flex-direction:column; gap:6px; color:var(--navy); font-size:14px; font-weight:800; margin-top:14px; }
+    .message-field input, .message-field textarea { width:100%; border:1px solid var(--border); border-radius:8px; padding:11px 12px; font:inherit; font-weight:400; color:var(--text); background:#fff; }
+    .message-field textarea { min-height:110px; resize:vertical; }
+    .message-field input:focus, .message-field textarea:focus { outline:2px solid rgba(29,78,216,.2); border-color:var(--blue); }
+    .message-actions { display:flex; justify-content:flex-end; gap:10px; margin-top:22px; }
+    .message-actions .btn-main, .message-actions .btn-sub { border:0; cursor:pointer; font-family:inherit; }
+
     .spec { background:rgba(9,23,44,0.8); border:1px solid rgba(147,197,253,0.3); border-radius:16px; padding:24px; }
     .spec h3 { font-size:19px; margin:8px 0 14px; }
     .rack { background:#061020; padding:14px; border-radius:10px; display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:14px; font-size:12.5px; }
@@ -102,7 +118,7 @@
       </div>
     </a>
     <div class="hd-right">
-      <a href="https://blog.naver.com/comajac" target="_blank" rel="noopener" class="btn-blog"><span class="n-badge">N</span> 시공사례 블로그</a>
+      <button type="button" class="btn-blog message-consult-btn">메시지 상담</button>
       <div class="phones">
         <a href="tel:010-6344-2364">📱 모바일 010-6344-2364</a>
         <span>|</span>
@@ -124,6 +140,7 @@
       <div class="btns">
         <a href="https://blog.naver.com/comajac" target="_blank" rel="noopener" class="btn-main">실제 현장 비포 & 애프터 보기 →</a>
         <a href="#work" class="btn-sub">전문 분야 확인</a>
+        <button type="button" class="btn-sub message-consult-btn">메시지 상담</button>
       </div>
     </div>
     <div class="spec">
@@ -186,7 +203,7 @@
     <div class="blog-grid" data-blog-grid>
       <div class="blog-empty">최신 글을 불러오는 중입니다.</div>
     </div>
-    <p class="blog-more"><a href="https://blog.naver.com/comajac" target="_blank" rel="noopener">네이버 블로그에서 더 보기 →</a></p>
+    <div class="blog-more"><a href="https://blog.naver.com/comajac" target="_blank" rel="noopener">네이버 블로그에서 더 보기 →</a><button type="button" class="btn-sub message-consult-btn">메시지 상담</button></div>
   </div>
 </section>
 <section>
@@ -244,11 +261,28 @@
     <p>통신단자함이나 책상 아래 상태를 찍어 보내주시면 작업 범위와 비용을 투명하게 안내해 드립니다.</p>
     <div class="cta-btns">
       <a href="https://blog.naver.com/comajac" target="_blank" rel="noopener" class="btn-main">네이버 블로그 시공사례 보기</a>
+      <button type="button" class="btn-sub message-consult-btn">메시지 상담</button>
       <a href="tel:010-6344-2364" class="btn-sub">📱 전화상담 바로연결 (모바일) 010-6344-2364</a>
       <a href="tel:032-553-2364" class="btn-sub">☎ 일반전화 032-553-2364</a>
     </div>
   </div>
 </section>
+
+
+<dialog class="message-dialog" id="message-dialog" aria-labelledby="message-dialog-title">
+  <form class="message-form" id="message-form">
+    <div class="message-form-head">
+      <div><span class="eyebrow">MESSAGE CONSULTATION</span><h3 id="message-dialog-title">메시지 상담</h3></div>
+      <button type="button" class="message-close" data-close-message aria-label="상담창 닫기">×</button>
+    </div>
+    <p class="message-help">작성 후 문자 앱이 열립니다. 현장 사진은 문자 앱에서 함께 보내 주세요.</p>
+    <label class="message-field">상호 혹은 성함<input name="customer" required placeholder="상호 또는 성함을 입력해 주세요" /></label>
+    <label class="message-field">주소<input name="address" required placeholder="시공 현장 주소를 입력해 주세요" /></label>
+    <label class="message-field">상담할 내용<textarea name="details" required placeholder="필요한 시공이나 현재 상황을 입력해 주세요"></textarea></label>
+    <label class="message-field">견적 희망 일자<input name="preferredDate" required placeholder="예: 2026년 12월 25일" /></label>
+    <div class="message-actions"><button type="button" class="btn-sub" data-close-message>취소</button><button type="submit" class="btn-main">문자 메시지 작성</button></div>
+  </form>
+</dialog>
 
 <footer>
   <div class="ft">
@@ -265,6 +299,31 @@
 </footer>
 
 <script>
+  (function setupMessageConsultation() {
+    const dialog = document.getElementById('message-dialog');
+    const form = document.getElementById('message-form');
+    if (!dialog || !form) return;
+    document.querySelectorAll('.message-consult-btn').forEach(button => {
+      button.addEventListener('click', () => {
+        if (typeof dialog.showModal === 'function') dialog.showModal();
+        else dialog.setAttribute('open', '');
+      });
+    });
+    document.querySelectorAll('[data-close-message]').forEach(button => button.addEventListener('click', () => dialog.close()));
+    dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const data = new FormData(form);
+      const body = [
+        '[신우아이티 메시지 상담]',
+        '상호 혹은 성함: ' + data.get('customer'),
+        '주소: ' + data.get('address'),
+        '상담할 내용: ' + data.get('details'),
+        '견적 희망 일자: ' + data.get('preferredDate')
+      ].join('\n');
+      window.location.href = 'sms:010-6344-2364?body=' + encodeURIComponent(body);
+    });
+  })();
   (async function loadLatestBlogPosts() {
     const grid = document.querySelector('[data-blog-grid]');
     if (!grid) return;
