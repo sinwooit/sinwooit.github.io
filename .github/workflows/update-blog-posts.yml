@@ -83,7 +83,13 @@ jobs:
                   "date": f"{published.year}년 {published.month}월 {published.day}일",
               })
 
-          new_posts = posts[:4]
+          network_posts = [post for post in posts if post["type"] == "network"][:3]
+          cable_posts = [post for post in posts if post["type"] == "cable"][:1]
+          new_posts = sorted(
+              network_posts + cable_posts,
+              key=lambda post: post["pubDate"],
+              reverse=True,
+          )
           try:
               with open("blog-posts.json", encoding="utf-8") as file:
                   existing = json.load(file)
