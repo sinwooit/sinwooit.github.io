@@ -1,7 +1,16 @@
 {
   "source": "https://blog.naver.com/comajac",
-  "updatedAt": "2026-12-18T13:07:59.904698Z",
+  "updatedAt": "2026-12-20T11:44:48.944042Z",
   "posts": [
+    {
+      "title": "고정IP와 유동IP, 제대로 구분해서 사용하고 계신가요?",
+      "url": "https://blog.naver.com/comajac/224524157203?fromRss=true&trackingCode=rss",
+      "category": "네트워크관련",
+      "pubDate": "Sun, 20 Dec 2026 19:57:04 +0900",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjBfMjgw/MDAxNzk3NzY0MjA2ODQw.sEg69hF80_LOmPTAe4MrFhqDkdO9kIUUPiD7iD5LVpQg.wAEv_9fv2lt2WthD34jQvByPN3_hpAl8-jRu0oo9BAwg.PNG/%B0%ED%C1%A4%C0%AF%B5%BFIP.png?type=s3",
+      "type": "network",
+      "date": "2026년 12월 20일"
+    },
     {
       "title": "인천 계양구 랜공사",
       "url": "https://blog.naver.com/comajac/224522033058?fromRss=true&trackingCode=rss",
@@ -19,15 +28,6 @@
       "image": "https://blogthumb.pstatic.net/MjAyNjEyMTRfMjM1/MDAxNzk3MjQ5MzgzNDcx.imJ0651fCLzqk58zVQY-fsVR0UhD20Nfgbsc2Y7LqPIg.4fg8ZNZJhi8ey8EREGCzuKWNjt3FGBn0HtSxXoC6EAog.PNG/%B9%CC%C3%DF%C8%A6%B1%B8%B0%F8%C0%E5.png?type=s3",
       "type": "network",
       "date": "2026년 12월 14일"
-    },
-    {
-      "title": "공인 IP와 사설 IP, 무엇이 다를까?",
-      "url": "https://blog.naver.com/comajac/224513905799?fromRss=true&trackingCode=rss",
-      "category": "네트워크관련",
-      "pubDate": "Sat, 12 Dec 2026 22:56:47 +0900",
-      "image": "https://blogthumb.pstatic.net/MjAyNjEyMTJfMTQg/MDAxNzk3MDgzNjQ1NDg3.OCsG31DJQi_WyKDwlX2EGz7cunuJojm8go9WOUGXU8Mg.pnVRe-DzgKpBqYnay-LYFGIzkc8AwHQS3CrW2_K1cNEg.PNG/%B0%F8%C0%CEIP%BB%E7%BC%B3iP.png?type=s3",
-      "type": "network",
-      "date": "2026년 12월 12일"
     },
     {
       "title": "인천 송도 사무실 선정리 작업",
