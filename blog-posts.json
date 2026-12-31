@@ -1,7 +1,16 @@
 {
   "source": "https://blog.naver.com/comajac",
-  "updatedAt": "2026-12-29T10:20:10.106352Z",
+  "updatedAt": "2026-12-31T12:55:22.281995Z",
   "posts": [
+    {
+      "title": "인터넷이 안 된다고 공유기 리셋?",
+      "url": "https://blog.naver.com/comajac/224538529314?fromRss=true&trackingCode=rss",
+      "category": "네트워크관련",
+      "pubDate": "Thu, 31 Dec 2026 20:37:37 +0900",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMzFfMTgw/MDAxNzk4NzE2OTg4NjYw.gk_csjSwCoCaL3TujnevkbT9NDRUTSFPLNodryPKeAIg.8feIawHyUU-CGMsz7rp4vnTFlb9p-mmOU6XCRQuq-Xwg.PNG/%B0%F8%C0%AF%B1%E2%B8%AE%BC%C2.png?type=s3",
+      "type": "network",
+      "date": "2026년 12월 31일"
+    },
     {
       "title": "인천 미추홀구 주안역 근처 보험대리점 네트워크 공사 중",
       "url": "https://blog.naver.com/comajac/224524225230?fromRss=true&trackingCode=rss",
@@ -19,15 +28,6 @@
       "image": "https://blogthumb.pstatic.net/MjAyNjEyMjBfMjgw/MDAxNzk3NzY0MjA2ODQw.sEg69hF80_LOmPTAe4MrFhqDkdO9kIUUPiD7iD5LVpQg.wAEv_9fv2lt2WthD34jQvByPN3_hpAl8-jRu0oo9BAwg.PNG/고정유동IP.png?type=s3",
       "type": "network",
       "date": "2026년 12월 20일"
-    },
-    {
-      "title": "인천 계양구 랜공사",
-      "url": "https://blog.naver.com/comajac/224522033058?fromRss=true&trackingCode=rss",
-      "category": "네트워크관련",
-      "pubDate": "Fri, 18 Dec 2026 20:13:12 +0900",
-      "image": "https://blogthumb.pstatic.net/MjAyNjEyMThfMjk4/MDAxNzk3NTkyMzYwMzAy.uVitwrcXAbOf3lotUE_zPSDhTGo4uSZj9p5oklr-MQUg.-jQxuYMkn6O-tJ5tad8qiPKGDLsjnPRT2HgXY-uMStwg.PNG/토탈안전.png?type=s3",
-      "type": "network",
-      "date": "2026년 12월 18일"
     },
     {
       "title": "주안 보험사무실 허브랙 선정리 과정",
