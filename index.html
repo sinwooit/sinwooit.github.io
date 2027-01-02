@@ -345,8 +345,8 @@
       if (!response.ok) throw new Error('blog-posts.json ' + response.status);
       const data = await response.json();
       const allPosts = Array.isArray(data.posts) ? data.posts : [];
-      const networkPosts = allPosts.filter(post => post.type === 'network').slice(0, 4);
-      const cablePosts = allPosts.filter(post => post.type === 'cable').slice(0, 2);
+      const networkPosts = allPosts.filter(post => post.category === '네트워크관련').slice(0, 4);
+      const cablePosts = allPosts.filter(post => ['각종 선정리', '선정리 작업'].includes(post.category)).slice(0, 2);
       const posts = [...networkPosts, ...cablePosts];
       if (!posts.length) throw new Error('No posts');
       grid.innerHTML = posts.map(post => `
