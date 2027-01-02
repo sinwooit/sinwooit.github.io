@@ -1,6 +1,6 @@
 {
   "source": "https://blog.naver.com/comajac",
-  "updatedAt": "2027-01-02T10:01:59.944870Z",
+  "updatedAt": "2027-01-02T10:47:03.928Z",
   "posts": [
     {
       "title": "인터넷이 안 된다고 공유기 리셋?",
@@ -39,15 +39,6 @@
       "date": "2026년 12월 18일"
     },
     {
-      "title": "선은 묶는 게 아니라 흐르게 하는 것입니다!",
-      "url": "https://blog.naver.com/comajac/224540734678",
-      "category": "브랜드스토리",
-      "pubDate": "Sat, 02 Jan 2027 19:29:20 +0900",
-      "image": "https://blogthumb.pstatic.net/MjAyNzAxMDJfMTE4/MDAxNzk4ODg0MjU3OTc2.yt6zEuFPdx54V5e1WoFNMxeAZEWN7M9vmiv4IPvylgIg.z7OtvBwzBEcAt-uGrlx6t5BTDNhLdFiwGDgDxHCuiWUg.PNG/%C8%E5%B8%A3%B4%C2%BC%B1%C1%A4%B8%AE.png?type=s3",
-      "type": "cable",
-      "date": "2027년 1월 2일"
-    },
-    {
       "title": "책상 밑 선정리 공연을 펼치다!",
       "url": "https://blog.naver.com/comajac/224540671764",
       "category": "각종 선정리",
@@ -55,6 +46,15 @@
       "image": "https://blogthumb.pstatic.net/MjAyNzAxMDJfMTAg/MDAxNzk4ODgxMjQ4ODMz.vaXD7pk6Svg4K27gsCG-le4CuLXcZotMtQXJC2m3duAg.TDzABr1lRzXUDya1Cm8wgMRmCPwTHfNfN0fdI0s2gzsg.PNG/%C6%F2%C5%C3.png?type=s3",
       "type": "cable",
       "date": "2027년 1월 2일"
+    },
+    {
+      "title": "인천 주안 보험대리점 네트워크 공사-랙정리 중심",
+      "url": "https://blog.naver.com/comajac/224539668130",
+      "category": "각종 선정리",
+      "pubDate": "Fri, 01 Jan 2027 20:19:55 +0900",
+      "image": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMTY2/MDAxNzk4ODAyMzQ2Nzc2.SGwvm4LbsgnbHk0oBC0IYbWNXHys-rUTtWlzHH0VW4Eg.88mu9ccR71xW5qU1lqAqDUw2gDlbQUDc2mxrA7l1iVEg.PNG/GA%C4%DA%B8%AE%BE%C6.png?type=s3",
+      "type": "cable",
+      "date": "2027년 1월 1일"
     }
   ]
 }
