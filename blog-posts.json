@@ -4,7 +4,7 @@
   "posts": [
     {
       "title": "인터넷이 안 된다고 공유기 리셋?",
-      "url": "https://blog.naver.com/comajac/224538529314?fromRss=true&trackingCode=rss",
+      "url": "https://blog.naver.com/comajac/224538529314",
       "category": "네트워크관련",
       "pubDate": "Thu, 31 Dec 2026 20:37:37 +0900",
       "image": "https://blogthumb.pstatic.net/MjAyNjEyMzFfMTgw/MDAxNzk4NzE2OTg4NjYw.gk_csjSwCoCaL3TujnevkbT9NDRUTSFPLNodryPKeAIg.8feIawHyUU-CGMsz7rp4vnTFlb9p-mmOU6XCRQuq-Xwg.PNG/%B0%F8%C0%AF%B1%E2%B8%AE%BC%C2.png?type=s3",
@@ -13,7 +13,7 @@
     },
     {
       "title": "인천 미추홀구 주안역 근처 보험대리점 네트워크 공사 중",
-      "url": "https://blog.naver.com/comajac/224524225230?fromRss=true&trackingCode=rss",
+      "url": "https://blog.naver.com/comajac/224524225230",
       "category": "네트워크관련",
       "pubDate": "Tue, 22 Dec 2026 19:00:00 +0900",
       "image": "https://blogthumb.pstatic.net/MjAyNjEyMjNfMzYg/MDAxNzk4MDIxOTQ1MTk0.LxpP27X9JyoP9vcj7Hwv--RcezaJ-MF7qNcwuTzeo3Mg.jYj2Hwlpr1tGZsIlWrKRU5sGIQnfiefDUb-e1NTRrNcg.PNG/신성쇼핑보험사.png?type=s3",
@@ -22,7 +22,7 @@
     },
     {
       "title": "고정IP와 유동IP, 제대로 구분해서 사용하고 계신가요?",
-      "url": "https://blog.naver.com/comajac/224524157203?fromRss=true&trackingCode=rss",
+      "url": "https://blog.naver.com/comajac/224524157203",
       "category": "네트워크관련",
       "pubDate": "Sun, 20 Dec 2026 19:57:04 +0900",
       "image": "https://blogthumb.pstatic.net/MjAyNjEyMjBfMjgw/MDAxNzk3NzY0MjA2ODQw.sEg69hF80_LOmPTAe4MrFhqDkdO9kIUUPiD7iD5LVpQg.wAEv_9fv2lt2WthD34jQvByPN3_hpAl8-jRu0oo9BAwg.PNG/고정유동IP.png?type=s3",
@@ -30,8 +30,26 @@
       "date": "2026년 12월 20일"
     },
     {
+      "title": "인천 계양구 랜공사",
+      "url": "https://blog.naver.com/comajac/224522033058",
+      "category": "네트워크관련",
+      "pubDate": "Fri, 18 Dec 2026 20:13:12 +0900",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMThfMjk4/MDAxNzk3NTkyMzYwMzAy.uVitwrcXAbOf3lotUE_zPSDhTGo4uSZj9p5oklr-MQUg.-jQxuYMkn6O-tJ5tad8qiPKGDLsjnPRT2HgXY-uMStwg.PNG/토탈안전.png?type=s3",
+      "type": "network",
+      "date": "2026년 12월 18일"
+    },
+    {
+      "title": "선은 묶는 게 아니라 흐르게 하는 것입니다!",
+      "url": "https://blog.naver.com/comajac/224540734678",
+      "category": "브랜드스토리",
+      "pubDate": "Sat, 02 Jan 2027 19:29:20 +0900",
+      "image": "https://blogthumb.pstatic.net/MjAyNzAxMDJfMTE4/MDAxNzk4ODg0MjU3OTc2.yt6zEuFPdx54V5e1WoFNMxeAZEWN7M9vmiv4IPvylgIg.z7OtvBwzBEcAt-uGrlx6t5BTDNhLdFiwGDgDxHCuiWUg.PNG/%C8%E5%B8%A3%B4%C2%BC%B1%C1%A4%B8%AE.png?type=s3",
+      "type": "cable",
+      "date": "2027년 1월 2일"
+    },
+    {
       "title": "책상 밑 선정리 공연을 펼치다!",
-      "url": "https://blog.naver.com/comajac/224540671764?fromRss=true&trackingCode=rss",
+      "url": "https://blog.naver.com/comajac/224540671764",
       "category": "각종 선정리",
       "pubDate": "Sat, 02 Jan 2027 18:15:44 +0900",
       "image": "https://blogthumb.pstatic.net/MjAyNzAxMDJfMTAg/MDAxNzk4ODgxMjQ4ODMz.vaXD7pk6Svg4K27gsCG-le4CuLXcZotMtQXJC2m3duAg.TDzABr1lRzXUDya1Cm8wgMRmCPwTHfNfN0fdI0s2gzsg.PNG/%C6%F2%C5%C3.png?type=s3",
